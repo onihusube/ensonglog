@@ -25,3 +25,29 @@
 当サイトでは、収集した情報を第三者と共有することはありません。また、Google Analyticsによって収集された情報は、Google社のプライバシーポリシーに従って管理されます。Google社によるデータの扱いについては次のサイトを確認してください。
 
 https://policies.google.com/technologies/partner-sites?hl=ja
+
+## 📚 C109 関連音源リスト 💿
+
+### 2日目（12/30 水曜日）
+
+|ホール|配置|サークル名|商品名|その他|
+|---|---|---|---|---|
+| 東7 | A 37ab | インテグラル | ネガイハテ サウンドトラック? |  |
+
+### 3日目（12/31 木曜日）
+
+|ホール|配置|サークル名|商品名|その他|
+|---|---|---|---|---|
+| 西2 | い 57b | ソロオーケストラ | D.C.Ⅱ楽曲カバーCD | [BOOTH](https://kennnotori.booth.pm/items/9297948) [試聴](https://www.youtube.com/watch?v=FTPqucKYDSY) |
+
+### 企業
+
+|ホール|配置|ブース名|商品名|その他|
+|---|---|---|---|---|
+| 西3 | 1123 | ケロQ&枕 | 素晴らしき日々 新装版ヴォーカルCD |  |
+| 西3 | 1123 | ケロQ&枕 | 夜の向日葵オルゴール |  |
+| 西4 | 1322 | アクアプラス | WHITE ALBUM2 Original Soundtrack ～anniversary chapter～ アナログレコード |  |
+| 西4 | 1322 | アクアプラス | WHITE ALBUM2 Original Soundtrack ～anniversary chapter～ | 再販 |
+| 西4 | 1322 | アクアプラス | WHITE ALBUM2 original soundtrack SPECIAL BOX -once again- | 再販 |
+| 西4 | 1323 | あいりすミスティリア!／オーガスト | あいりすミスティリア！ ORIGINAL SOUND TRACK VOL.10 | [BOOTH](https://august-soft.booth.pm/items/9259980) |
+| 西4 | 1431 | マブラヴシリーズ | マブラヴ ガールズガーデン ボーカルコレクション |  |
