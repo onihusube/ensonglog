@@ -17,6 +17,8 @@
 
 `album` の調査項目は `title`、`brand`、`media`、`catalog`、`dates`、`track_counts` である。`layout` は表示形式として `album` または `soundtrack` を選び、判定前は null とする。`track_counts` は公称曲数を示し、`total` に総数、`by_disc` に DISC 1 から順に各盤の曲数を入れる。総数だけ判明していれば `by_disc` を空配列とし、内訳だけ判明していれば `total` を null とする。公称数自体がなければ `track_counts` は null とする。
 
+`published_year` は[用途に応じて選んだ年](notation.md#曲ごとに保存する年)を保存する欄である。シートにもこの値を転記し、ページ生成時に年を選び直さない。
+
 `tracks` の各行は `disc` と `position` で一意に識別する。`raw_title` には資料から転記した文字列を入れる。調査項目は `number`、`title`、`version`、`vocals`、`work`、`category`、`lyricists`、`composers`、`arrangers`、`published_year`、`work_year`、`version_year`、`duration` である。`duration` はアルバム系では任意であり省略できるが、それ以外の調査項目は値がなくてもキーを置く。
 
 `album` と各曲の `notes` には追加情報を、`album.links` には購入・試聴・公式案内などの配列を入れる（空なら `[]`）。各要素に出典 ID を付ける。商品・曲の構造上の判断は `review` に補足できる。
@@ -59,7 +61,7 @@
   "published_year": null,
   "work_year": null,
   "basis": [{"fields":["title"],"refs":["S1"]}],
-  "gaps": [{"fields":["published_year","work_year"],"status":"Unsearched","reason":"公式OPと製品情報を調べる"}]
+  "gaps": [{"fields":["published_year","work_year"],"status":"Unsearched","reason":"周年記念曲の発表と製品情報を調べる"}]
 }
 ~~~
 
@@ -69,7 +71,7 @@
   "work_year": null,
   "basis": [
     {"fields":["title"],"refs":["S1"]},
-    {"fields":["published_year"],"refs":["S2"],"note":"原作公式OPが2015年公開"}
+    {"fields":["published_year"],"refs":["S2"],"note":"ゲーム発売後の周年記念曲を2015年に初披露"}
   ],
   "gaps": [{"fields":["work_year"],"status":"Unsearched","reason":"該当版の製品情報を調べる"}]
 }

@@ -36,7 +36,7 @@
       "lyricists": ["雨野しずく"],
       "composers": ["岬ユウ"],
       "arrangers": ["岬ユウ"],
-      "published_year": 2024,
+      "published_year": 2025,
       "work_year": 2025,
       "version_year": null,
       "notes": [],
@@ -46,7 +46,7 @@
           "fields": ["work", "category", "lyricists", "composers", "arrangers", "work_year"],
           "refs": ["C"]
         },
-        {"fields": ["published_year"], "refs": ["D"]}
+        {"fields": ["published_year"], "refs": ["C", "D"], "note": "2024年に先行公開された本編 OP。ゲーム発売年の2025年を採用。"}
       ],
       "gaps": [
         {
