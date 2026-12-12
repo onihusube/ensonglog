@@ -44,8 +44,19 @@ https://policies.google.com/technologies/partner-sites?hl=ja
 
 |ホール|配置|ブース名|商品名|その他|
 |---|---|---|---|---|
-| 西3 | 1123 | ケロQ&枕 | 素晴らしき日々 新装版ヴォーカルCD |  |
+| 西3 | 1123 | ケロQ&枕 | 素晴らしき日々 新装版 ヴォーカルCD |  |
+| 西3 | 1123 | ケロQ&枕 | 素晴らしき日々 新装版 サウンドトラックCD |  |
 | 西3 | 1123 | ケロQ&枕 | 夜の向日葵オルゴール |  |
+| 西3 | 1134 | アリスソフト | 超昂大戦　エスカレーションヒロインズ 第三部 オリジナルサウンドトラック |  |
+| 西3 | 1134 | アリスソフト | 超昂大戦　エスカレーションヒロインズ　第一部／第二部　オリジナルサウンドトラック | 再販 |
+| 西4 | 1162 | ムービック | 白昼夢の青写真『echoes of Epiphany』 | 再販 [BOOTH](https://laplacian.booth.pm/items/6803423) [🎵🔗](https://linkco.re/QGZ6HsS6) |
+| 西4 | 1271 | ビジュアルアーツ | Summer Pockets Piano Arrange Album "ILLUMINA" | VA冬フェス先行 |
+| 西4 | 1271 | ビジュアルアーツ | anemoi キャラクターソング『Echo』 | VA冬フェス先行 |
+| 西4 | 1271 | ビジュアルアーツ | CLANNAD 16bit Arrangements | VA冬フェス先行 |
+| 西4 | 1271 | ビジュアルアーツ | Kanon 16bit Arrangements | VA冬フェス先行 再販 |
+| 西4 | 1271 | ビジュアルアーツ | AIR 16bit Arrangements | VA冬フェス先行 再販 |
+| 西4 | 1271 | ビジュアルアーツ | tone work's Harmony : 3rd note ～銀色、遥か | VA冬フェス先行 |
+| 西4 | 1271 | ビジュアルアーツ | Beyond the Sounds 60 - KAZUYA TAKASE 60TH ANNIVERSARY - | VA冬フェス先行 |
 | 西4 | 1322 | アクアプラス | WHITE ALBUM2 Original Soundtrack ～anniversary chapter～ アナログレコード |  |
 | 西4 | 1322 | アクアプラス | WHITE ALBUM2 Original Soundtrack ～anniversary chapter～ | 再販 |
 | 西4 | 1322 | アクアプラス | WHITE ALBUM2 original soundtrack SPECIAL BOX -once again- | 再販 |
