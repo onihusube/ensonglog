@@ -1,6 +1,6 @@
 # 調査 JSON の検証と Google スプレッドシートの更新
 
-既存の [v1 スキーマ](../schema/album.schema.json) と [出力仕様](../output.md) を使う。特定のモデルや GitHub の認証には依存せず、Python 3.10 以上と jsonschema 4 系があればクラウドの実行環境でも動かせる。スケジュール実行・ページ生成・PR 作成は対象に含めない。
+既存の [v1 スキーマ](../schema/album.schema.json) と [出力仕様](../output.md) を使う。特定のモデルや GitHub の認証には依存せず、Python 3.10 以上と jsonschema 4 系があればクラウドの実行環境でも動かせる。保存後のページ生成と PR 作成については [GitHub Actions の設定と運用](../automation.md) を参照する。
 
 ## 最初の確認
 
