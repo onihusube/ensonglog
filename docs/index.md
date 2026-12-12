@@ -33,6 +33,7 @@ https://policies.google.com/technologies/partner-sites?hl=ja
 |ホール|配置|サークル名|商品名|その他|
 |---|---|---|---|---|
 | 東7 | A 37ab | インテグラル | ネガイハテ サウンドトラック? |  |
+| 東7 | I 27b | ショコラ*プラネット | ショコラ*プラネット 1st Vocal album『Comet』 | [試聴](https://www.youtube.com/watch?v=EeuIbaZSfeo) |
 
 ### 3日目（12/31 木曜日）
 
@@ -46,7 +47,7 @@ https://policies.google.com/technologies/partner-sites?hl=ja
 |---|---|---|---|---|
 | 西3 | 1123 | ケロQ&枕 | 素晴らしき日々 新装版 ヴォーカルCD |  |
 | 西3 | 1123 | ケロQ&枕 | 素晴らしき日々 新装版 サウンドトラックCD |  |
-| 西3 | 1123 | ケロQ&枕 | 夜の向日葵オルゴール |  |
+| 西3 | 1123 | ケロQ&枕 | 素晴らしき日々 夜の向日葵オルゴール |  |
 | 西3 | 1134 | アリスソフト | 超昂大戦　エスカレーションヒロインズ 第三部 オリジナルサウンドトラック |  |
 | 西3 | 1134 | アリスソフト | 超昂大戦　エスカレーションヒロインズ　第一部／第二部　オリジナルサウンドトラック | 再販 |
 | 西4 | 1162 | ムービック | 白昼夢の青写真『echoes of Epiphany』 | 再販 [BOOTH](https://laplacian.booth.pm/items/6803423) [🎵🔗](https://linkco.re/QGZ6HsS6) |
