@@ -1,0 +1,770 @@
+{
+  "schema_version": 1,
+  "album_id": "DEMO-3",
+  "issue": null,
+  "phase": "Verify",
+  "state": "Ready",
+  "album": {
+    "title": "灯りを集めて",
+    "brand": "北庭音楽室",
+    "layout": "album",
+    "media": [
+      "CD"
+    ],
+    "catalog": [
+      "KT-01",
+      "KT-02"
+    ],
+    "dates": [
+      {
+        "event": "先行頒布",
+        "date": "2026-02-28"
+      },
+      {
+        "event": "一般発売",
+        "date": "2026-03"
+      }
+    ],
+    "track_counts": {
+      "total": 10,
+      "by_disc": [
+        5,
+        5
+      ]
+    },
+    "links": [],
+    "notes": [],
+    "basis": [
+      {
+        "fields": [
+          "title",
+          "brand",
+          "media",
+          "catalog",
+          "dates",
+          "track_counts"
+        ],
+        "refs": [
+          "L"
+        ]
+      }
+    ],
+    "gaps": []
+  },
+  "tracks": [
+    {
+      "disc": 1,
+      "position": 1,
+      "raw_title": "灯り",
+      "number": "01",
+      "title": "灯り",
+      "version": "Remastering",
+      "vocals": [
+        "月丘リナ"
+      ],
+      "work": "窓辺の街",
+      "category": "OP",
+      "lyricists": [
+        "羽根ミオ"
+      ],
+      "composers": [
+        "北庭レン"
+      ],
+      "arrangers": [
+        "北庭レン"
+      ],
+      "published_year": 2015,
+      "work_year": 2016,
+      "version_year": 2026,
+      "notes": [],
+      "basis": [
+        {
+          "fields": [
+            "number",
+            "title",
+            "version",
+            "vocals",
+            "category",
+            "lyricists",
+            "composers",
+            "arrangers"
+          ],
+          "refs": [
+            "L"
+          ],
+          "note": "DISC 1 の 01 と共通クレジット"
+        },
+        {
+          "fields": [
+            "work",
+            "published_year",
+            "work_year",
+            "version_year"
+          ],
+          "refs": [
+            "H"
+          ],
+          "note": "01 の初出記録"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "disc": 1,
+      "position": 2,
+      "raw_title": "白い砂",
+      "number": "02",
+      "title": "白い砂",
+      "version": null,
+      "vocals": [
+        "野路ミキ"
+      ],
+      "work": "夏の便り",
+      "category": "収録曲",
+      "lyricists": [
+        "羽根ミオ"
+      ],
+      "composers": [
+        "北庭レン"
+      ],
+      "arrangers": [
+        "北庭レン"
+      ],
+      "published_year": 2018,
+      "work_year": 2018,
+      "version_year": null,
+      "notes": [],
+      "basis": [
+        {
+          "fields": [
+            "number",
+            "title",
+            "vocals",
+            "category",
+            "lyricists",
+            "composers",
+            "arrangers"
+          ],
+          "refs": [
+            "L"
+          ],
+          "note": "DISC 1 の 02 と共通クレジット"
+        },
+        {
+          "fields": [
+            "work",
+            "published_year",
+            "work_year"
+          ],
+          "refs": [
+            "H"
+          ],
+          "note": "02 の初出記録"
+        }
+      ],
+      "gaps": [
+        {
+          "fields": [
+            "version",
+            "version_year"
+          ],
+          "status": "NotApplicable",
+          "reason": "個別の版指定なし",
+          "refs": [
+            "L",
+            "H"
+          ]
+        }
+      ]
+    },
+    {
+      "disc": 1,
+      "position": 3,
+      "raw_title": "空色ブーケ",
+      "number": "03",
+      "title": "空色ブーケ",
+      "version": null,
+      "vocals": [
+        "星庭楽団"
+      ],
+      "work": null,
+      "category": "提供曲",
+      "lyricists": [
+        "羽根ミオ"
+      ],
+      "composers": [
+        "北庭レン"
+      ],
+      "arrangers": [
+        "北庭レン"
+      ],
+      "published_year": 2020,
+      "work_year": null,
+      "version_year": null,
+      "notes": [
+        {
+          "text": "星庭楽団への提供曲。",
+          "refs": [
+            "L"
+          ]
+        }
+      ],
+      "basis": [
+        {
+          "fields": [
+            "number",
+            "title",
+            "vocals",
+            "category",
+            "lyricists",
+            "composers",
+            "arrangers"
+          ],
+          "refs": [
+            "L"
+          ],
+          "note": "DISC 1 の 03 と共通クレジット"
+        },
+        {
+          "fields": [
+            "published_year"
+          ],
+          "refs": [
+            "H"
+          ],
+          "note": "03 の初出記録"
+        }
+      ],
+      "gaps": [
+        {
+          "fields": [
+            "version",
+            "version_year"
+          ],
+          "status": "NotApplicable",
+          "reason": "個別の版指定なし",
+          "refs": [
+            "L",
+            "H"
+          ]
+        },
+        {
+          "fields": [
+            "work",
+            "work_year"
+          ],
+          "status": "NotApplicable",
+          "reason": "関連作品の指定なし",
+          "refs": [
+            "L",
+            "H"
+          ]
+        }
+      ]
+    },
+    {
+      "disc": 1,
+      "position": 4,
+      "raw_title": "水面の地図",
+      "number": "04",
+      "title": "水面の地図",
+      "version": null,
+      "vocals": [
+        "月丘リナ"
+      ],
+      "work": null,
+      "category": "書き下ろし",
+      "lyricists": [
+        "羽根ミオ"
+      ],
+      "composers": [
+        "北庭レン"
+      ],
+      "arrangers": [
+        "北庭レン"
+      ],
+      "published_year": 2026,
+      "work_year": null,
+      "version_year": null,
+      "notes": [
+        {
+          "text": "本盤のための書き下ろし。",
+          "refs": [
+            "L"
+          ]
+        }
+      ],
+      "basis": [
+        {
+          "fields": [
+            "number",
+            "title",
+            "vocals",
+            "category",
+            "lyricists",
+            "composers",
+            "arrangers"
+          ],
+          "refs": [
+            "L"
+          ],
+          "note": "DISC 1 の 04 と共通クレジット"
+        },
+        {
+          "fields": [
+            "published_year"
+          ],
+          "refs": [
+            "H"
+          ],
+          "note": "04 の初出記録"
+        }
+      ],
+      "gaps": [
+        {
+          "fields": [
+            "version",
+            "version_year"
+          ],
+          "status": "NotApplicable",
+          "reason": "個別の版指定なし",
+          "refs": [
+            "L",
+            "H"
+          ]
+        },
+        {
+          "fields": [
+            "work",
+            "work_year"
+          ],
+          "status": "NotApplicable",
+          "reason": "関連作品の指定なし",
+          "refs": [
+            "L",
+            "H"
+          ]
+        }
+      ]
+    },
+    {
+      "disc": 1,
+      "position": 5,
+      "raw_title": "七つの灯台 (Re:arrange)",
+      "number": "05",
+      "title": "七つの灯台 (Re:arrange)",
+      "version": "Re:arrange",
+      "vocals": [
+        "野路ミキ"
+      ],
+      "work": "群青日記",
+      "category": "ED",
+      "lyricists": [
+        "羽根ミオ"
+      ],
+      "composers": [
+        "北庭レン"
+      ],
+      "arrangers": [
+        "霧島ナオ"
+      ],
+      "published_year": 2017,
+      "work_year": 2017,
+      "version_year": 2026,
+      "notes": [],
+      "basis": [
+        {
+          "fields": [
+            "number",
+            "title",
+            "version",
+            "vocals",
+            "category",
+            "lyricists",
+            "composers",
+            "arrangers"
+          ],
+          "refs": [
+            "L"
+          ],
+          "note": "DISC 1 の 05 と共通クレジット"
+        },
+        {
+          "fields": [
+            "work",
+            "published_year",
+            "work_year",
+            "version_year"
+          ],
+          "refs": [
+            "H"
+          ],
+          "note": "05 の初出記録"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "disc": 2,
+      "position": 1,
+      "raw_title": "青い庭 (Cover)",
+      "number": "06",
+      "title": "青い庭 (Cover)",
+      "version": "Cover",
+      "vocals": [
+        "月丘リナ"
+      ],
+      "work": "春の庭",
+      "category": "主題歌",
+      "lyricists": [
+        "羽根ミオ"
+      ],
+      "composers": [
+        "北庭レン"
+      ],
+      "arrangers": [
+        "北庭レン"
+      ],
+      "published_year": 2019,
+      "work_year": 2019,
+      "version_year": 2024,
+      "notes": [
+        {
+          "text": "原曲歌唱は野路ミキ。カバーの歌唱は月丘リナ。",
+          "refs": [
+            "L"
+          ]
+        }
+      ],
+      "basis": [
+        {
+          "fields": [
+            "number",
+            "title",
+            "version",
+            "vocals",
+            "category",
+            "lyricists",
+            "composers",
+            "arrangers"
+          ],
+          "refs": [
+            "L"
+          ],
+          "note": "DISC 2 の 06 と共通クレジット"
+        },
+        {
+          "fields": [
+            "work",
+            "published_year",
+            "work_year",
+            "version_year"
+          ],
+          "refs": [
+            "H"
+          ],
+          "note": "06 の初出記録"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "disc": 2,
+      "position": 2,
+      "raw_title": "白い砂 (Instrumental)",
+      "number": "07",
+      "title": "白い砂 (Instrumental)",
+      "version": "Instrumental",
+      "vocals": null,
+      "work": "夏の便り",
+      "category": "収録曲",
+      "lyricists": null,
+      "composers": [
+        "北庭レン"
+      ],
+      "arrangers": [
+        "北庭レン"
+      ],
+      "published_year": 2018,
+      "work_year": 2018,
+      "version_year": 2018,
+      "notes": [
+        {
+          "text": "原曲の作詞は羽根ミオ。器楽トラックの歌唱・作詞欄は該当なし。",
+          "refs": [
+            "L"
+          ]
+        }
+      ],
+      "basis": [
+        {
+          "fields": [
+            "number",
+            "title",
+            "version",
+            "category",
+            "composers",
+            "arrangers"
+          ],
+          "refs": [
+            "L"
+          ],
+          "note": "DISC 2 の 07 と共通クレジット"
+        },
+        {
+          "fields": [
+            "work",
+            "published_year",
+            "work_year",
+            "version_year"
+          ],
+          "refs": [
+            "H"
+          ],
+          "note": "07 の初出記録"
+        }
+      ],
+      "gaps": [
+        {
+          "fields": [
+            "vocals",
+            "lyricists"
+          ],
+          "status": "NotApplicable",
+          "reason": "歌唱のない器楽曲",
+          "refs": [
+            "L",
+            "H"
+          ]
+        }
+      ]
+    },
+    {
+      "disc": 2,
+      "position": 3,
+      "raw_title": "夕暮れのレール (Game Size)",
+      "number": "08",
+      "title": "夕暮れのレール (Game Size)",
+      "version": "Game Size",
+      "vocals": [
+        "野路ミキ"
+      ],
+      "work": "灯台のある駅",
+      "category": "OP",
+      "lyricists": [
+        "羽根ミオ"
+      ],
+      "composers": [
+        "北庭レン"
+      ],
+      "arrangers": [
+        "北庭レン"
+      ],
+      "published_year": 2021,
+      "work_year": 2022,
+      "version_year": 2022,
+      "notes": [],
+      "basis": [
+        {
+          "fields": [
+            "number",
+            "title",
+            "version",
+            "vocals",
+            "category",
+            "lyricists",
+            "composers",
+            "arrangers"
+          ],
+          "refs": [
+            "L"
+          ],
+          "note": "DISC 2 の 08 と共通クレジット"
+        },
+        {
+          "fields": [
+            "work",
+            "published_year",
+            "work_year",
+            "version_year"
+          ],
+          "refs": [
+            "H"
+          ],
+          "note": "08 の初出記録"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "disc": 2,
+      "position": 4,
+      "raw_title": "海の記憶",
+      "number": "09",
+      "title": "海の記憶",
+      "version": null,
+      "vocals": null,
+      "work": "灯台のある駅",
+      "category": "BGM",
+      "lyricists": null,
+      "composers": [
+        "北庭レン"
+      ],
+      "arrangers": [
+        "北庭レン"
+      ],
+      "published_year": 2022,
+      "work_year": 2022,
+      "version_year": null,
+      "notes": [
+        {
+          "text": "Guitar：霧島ナオ",
+          "refs": [
+            "L"
+          ]
+        }
+      ],
+      "basis": [
+        {
+          "fields": [
+            "number",
+            "title",
+            "category",
+            "composers",
+            "arrangers"
+          ],
+          "refs": [
+            "L"
+          ],
+          "note": "DISC 2 の 09 と共通クレジット"
+        },
+        {
+          "fields": [
+            "work",
+            "published_year",
+            "work_year"
+          ],
+          "refs": [
+            "H"
+          ],
+          "note": "09 の初出記録"
+        }
+      ],
+      "gaps": [
+        {
+          "fields": [
+            "version",
+            "version_year"
+          ],
+          "status": "NotApplicable",
+          "reason": "個別の版指定なし",
+          "refs": [
+            "L",
+            "H"
+          ]
+        },
+        {
+          "fields": [
+            "vocals",
+            "lyricists"
+          ],
+          "status": "NotApplicable",
+          "reason": "歌唱のない器楽曲",
+          "refs": [
+            "L",
+            "H"
+          ]
+        }
+      ]
+    },
+    {
+      "disc": 2,
+      "position": 5,
+      "raw_title": "群青の向こう",
+      "number": "10",
+      "title": "群青の向こう",
+      "version": null,
+      "vocals": [
+        "星庭楽団 feat. 月丘リナ"
+      ],
+      "work": "群青日記",
+      "category": "挿入歌",
+      "lyricists": [
+        "羽根ミオ"
+      ],
+      "composers": [
+        "北庭レン"
+      ],
+      "arrangers": [
+        "北庭レン"
+      ],
+      "published_year": 2017,
+      "work_year": 2017,
+      "version_year": null,
+      "notes": [],
+      "basis": [
+        {
+          "fields": [
+            "number",
+            "title",
+            "vocals",
+            "category",
+            "lyricists",
+            "composers",
+            "arrangers"
+          ],
+          "refs": [
+            "L"
+          ],
+          "note": "DISC 2 の 10 と共通クレジット"
+        },
+        {
+          "fields": [
+            "work",
+            "published_year",
+            "work_year"
+          ],
+          "refs": [
+            "H"
+          ],
+          "note": "10 の初出記録"
+        }
+      ],
+      "gaps": [
+        {
+          "fields": [
+            "version",
+            "version_year"
+          ],
+          "status": "NotApplicable",
+          "reason": "個別の版指定なし",
+          "refs": [
+            "L",
+            "H"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "L",
+      "kind": "input",
+      "ref": "examples/variants.md",
+      "locator": "資料 L　商品とライナーノーツ",
+      "finding": "2枚組・全10曲の曲名、個別の版、担当者と例外。"
+    },
+    {
+      "id": "H",
+      "kind": "input",
+      "ref": "examples/variants.md",
+      "locator": "資料 H　制作元の初出記録",
+      "finding": "原曲の初公開、関連作品の発売、収録版の初公開を通し番号で照合。"
+    }
+  ],
+  "review": [
+    "全10曲を原資料の通し番号で照合。2枚目は06から始まり掲載順は1に戻る。",
+    "01は先行OP、02は旧譜、03は提供先、04は本盤新曲。05は編曲者の例外を適用。06〜10は名義・サイズ・担当範囲を確認。"
+  ],
+  "next": []
+}

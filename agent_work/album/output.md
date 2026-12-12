@@ -48,6 +48,33 @@
 
 `attempts` は調査の事実を短く記録する。思考過程の記録は不要。`number` や `version` が資料上で設定されていない場合は、その資料で確認した範囲を示して `NotApplicable` としてよい。資料を読めていない場合は使わない。
 
+## 値と根拠は一緒に更新する
+
+例えば調査の結果 `published_year` が確定したら、年を整数で入れ、出典を `sources` に追加して `basis` から参照する。元の `gaps` からは確定した項目だけを取り除き、空になった `gaps` の要素は残さない。同じ `gaps` 要素に含まれていた他の未確定項目や、別の確定項目の根拠は維持する。
+
+調査前と調査後の該当部分を抜粋して示す。出典 S1 と S2 は既に登録されているものとする。
+
+~~~json
+{
+  "published_year": null,
+  "work_year": null,
+  "basis": [{"fields":["title"],"refs":["S1"]}],
+  "gaps": [{"fields":["published_year","work_year"],"status":"Unsearched","reason":"公式OPと製品情報を調べる"}]
+}
+~~~
+
+~~~json
+{
+  "published_year": 2015,
+  "work_year": null,
+  "basis": [
+    {"fields":["title"],"refs":["S1"]},
+    {"fields":["published_year"],"refs":["S2"],"note":"原作公式OPが2015年公開"}
+  ],
+  "gaps": [{"fields":["work_year"],"status":"Unsearched","reason":"該当版の製品情報を調べる"}]
+}
+~~~
+
 ## 分割実行とスプレッドシート
 
 全体を返せるときは常に商品全体の JSON を返す。曲の範囲だけの更新を依頼された場合は、同じ形式の `tracks` の対象行、参照する `sources`、`album_id`、`review`、`next` だけを **更新分** と明示して返してよい。更新分は単独では商品全体のスキーマを満たさない。範囲外の曲を消さずに統合し、再検証してから完了とする。
@@ -59,6 +86,18 @@
 | Evidence | album_id + id | sources の各要素 |
 | Jobs | 依頼側のジョブ ID | 商品 ID、工程、対象範囲、進捗、再開先 |
 
-シートの使用は任意である。列がなければ、指定の結果欄に対象オブジェクトを JSON 文字列として保存する。行の対応を特定できなければ変更せず更新分を返す。同じ資料の同じ箇所には既存の ID を維持し、別の資料に既存の ID を使い回さない。新しい資料は例えば `D2T05-S01` のように作業範囲ごとに区別する。人の修正や他の実行との競合を検出したら上書きしない。
+シートの使用は任意である。既存の4表に保存するときは [変換ツール](tools/README.md) で検査済みの全体データを変換する。必須列が不足している場合は更新を保留し、JSON を引き渡す。行の対応を特定できなければ変更せず更新分を返す。同じ資料の同じ箇所には既存の ID を維持し、別の資料に既存の ID を使い回さない。新しい資料は例えば `D2T05-S01` のように作業範囲ごとに区別する。人の修正や他の実行との競合を検出したら上書きしない。
 
 ジョブの完了と商品の調査完了は別に扱う。保存先がある場合は書き込み後に読み直し、ID、行数、欠落、文字化けを確認してからそのジョブを完了とする。
+
+### シートと JSON の型
+
+| 対象 | シート上の表現 |
+|---|---|
+| issue、schema_version、disc、position、3種類の年、Jobs.attempts | 数値セルの整数 |
+| number、duration、ID、曲名など | 文字列セル。例は `01`、`3:45`。先頭のゼロも保存 |
+| 配列、オブジェクト | JSON 文字列。例は `["CD"]`。空配列も `[]` と記録 |
+| null | 空セル。文字列の `null` は入力しない |
+| アルバムで省略した duration | 空セルで、basis と gaps のどちらにも含めない。明示した null は gaps に含める |
+
+`Jobs.status` は Pending / Running / Waiting / Done / Failed、`Albums.state` は Working / NeedsReview / Ready のいずれかとする。工程は両方とも Extract / Research / Verify を使う。ジョブの実行回数に曲数を入れない。`Jobs.memo` は依頼者が編集する。

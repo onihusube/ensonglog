@@ -21,18 +21,6 @@
 4. コピペ、同じプレスリリース、他 DB の転載、既存メモを基にした記事を独立した根拠に数えない。出典が循環していないか確認する。
 5. 資料の内容が矛盾し、版の違い・訂正・誤記と切り分けられない場合は保留する。候補を並べ、それぞれの該当箇所を直接確認できるようにする。
 
-### 信頼度の高い情報サイト
-
-公式サイト等の1次ソースが得られない場合でも、次のサイトの情報は信頼度が高いと判断できるため採用しても良い
-
-- ErogameScape: https://erogamescape.org/~ap2/ero/toukei_kaiseki/
-- ERCR: https://w.atwiki.jp/ercr/
-- BANDiTの隠れ家:
-    - https://www.alchemics.co.jp/users/bandit/vocal.html
-    - https://www.alchemics.co.jp/users/bandit/cvocal.html
-
-また、apple music等配信サービスあるいはそれらのまとめリンクサービス（Tunecore）から得られる情報も比較的信頼度が高い。ただし、これらのサイトはクリエイターの細かい担当などが独自表記になっている場合があるので注意する。
-
 ## 何を引き継げるか
 
 | 比較結果 | 補完方針 |
