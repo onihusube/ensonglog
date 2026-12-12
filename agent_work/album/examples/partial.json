@@ -1,0 +1,121 @@
+{
+  "schema_version": 1,
+  "album_id": "DEMO-2",
+  "issue": null,
+  "phase": "Extract",
+  "state": "Working",
+  "album": {
+    "layout": "soundtrack",
+    "title": "『雨の画室』オリジナルサウンドトラック",
+    "brand": "絵窓工房",
+    "media": ["CD"],
+    "catalog": null,
+    "dates": [{"event": "発売", "date": "2025-07-01"}],
+    "track_counts": {"total": 2, "by_disc": [1, 1]},
+    "links": [],
+    "notes": [{"text": "音楽制作：夕立楽団（商品全体）", "refs": ["E"]}],
+    "basis": [{"fields": ["title", "brand", "media", "dates", "track_counts"], "refs": ["E"]}],
+    "gaps": [
+      {
+        "fields": ["catalog"],
+        "status": "Inaccessible",
+        "reason": "資料 G のとおり裏面を取得できない。代替資料の調査が必要。",
+        "attempts": ["裏面の拡大画像の取得に失敗。資料 E の本文には記載なし。"]
+      }
+    ]
+  },
+  "tracks": [
+    {
+      "disc": 1,
+      "position": 1,
+      "raw_title": "雨粒",
+      "number": "01",
+      "title": "雨粒",
+      "version": null,
+      "vocals": null,
+      "work": null,
+      "category": "BGM",
+      "lyricists": null,
+      "composers": null,
+      "arrangers": null,
+      "published_year": null,
+      "work_year": null,
+      "version_year": null,
+      "duration": "1:05",
+      "notes": [],
+      "basis": [{"fields": ["number", "title", "category", "duration"], "refs": ["F"]}],
+      "gaps": [
+        {
+          "fields": ["vocals", "lyricists"],
+          "status": "NotApplicable",
+          "reason": "資料 F で器楽 BGM と明示。"
+        },
+        {
+          "fields": ["version", "version_year"],
+          "status": "NotApplicable",
+          "reason": "資料 F の1曲目に別版指定なし。"
+        },
+        {
+          "fields": ["work", "composers", "arrangers", "published_year", "work_year"],
+          "status": "Unsearched",
+          "reason": "作品公式、初出の記録、曲別のクレジットをこれから確認する。"
+        }
+      ]
+    },
+    {
+      "disc": 2,
+      "position": 1,
+      "raw_title": "雨粒 (Vocal Arrange)",
+      "number": "02",
+      "title": "雨粒 (Vocal Arrange)",
+      "version": "Vocal Arrange",
+      "vocals": ["若葉ミオ"],
+      "work": null,
+      "category": null,
+      "lyricists": null,
+      "composers": null,
+      "arrangers": null,
+      "published_year": null,
+      "work_year": null,
+      "version_year": null,
+      "duration": null,
+      "notes": [],
+      "basis": [{"fields": ["number", "title", "version", "vocals"], "refs": ["F"]}],
+      "gaps": [
+        {
+          "fields": [
+            "work",
+            "category",
+            "lyricists",
+            "composers",
+            "arrangers",
+            "published_year",
+            "work_year",
+            "version_year",
+            "duration"
+          ],
+          "status": "Unsearched",
+          "reason": "作品公式、初出の記録、曲別のクレジットをこれから確認する。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "E",
+      "kind": "input",
+      "ref": "examples/README.md",
+      "locator": "資料 E　商品ページ",
+      "finding": "絵窓工房、CD 2枚組各1曲。2025年7月1日発売。音楽制作は夕立楽団。"
+    },
+    {
+      "id": "F",
+      "kind": "input",
+      "ref": "examples/README.md",
+      "locator": "資料 F　曲目欄",
+      "finding": "DISC 1 は器楽 BGM「雨粒」1分5秒。DISC 2 は若葉ミオ歌唱の別アレンジ。番号は通し。"
+    }
+  ],
+  "review": ["資料 E と F で全2曲を照合。音楽制作の全体名義は各曲の作曲者に割り当てていない。"],
+  "next": ["商品名と絵窓工房で別の販売ページを探し、型番と曲別担当を確認する。", "DISC 1・2 の掲載順1について作品側の資料と配信版を調べる。"]
+}

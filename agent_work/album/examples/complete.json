@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "album_id": "DEMO-1",
+  "issue": null,
+  "phase": "Verify",
+  "state": "Ready",
+  "album": {
+    "layout": "album",
+    "title": "青い時計",
+    "brand": "水辺レコード",
+    "media": ["CD"],
+    "catalog": ["MZB-001"],
+    "dates": [{"event": "発売", "date": "2025-04-06"}],
+    "track_counts": {"total": 1, "by_disc": [1]},
+    "links": [],
+    "notes": [],
+    "basis": [
+      {
+        "fields": ["title", "brand", "media", "catalog", "dates", "track_counts"],
+        "refs": ["B"]
+      }
+    ],
+    "gaps": []
+  },
+  "tracks": [
+    {
+      "disc": 1,
+      "position": 1,
+      "raw_title": "青い時計",
+      "number": "01",
+      "title": "青い時計",
+      "version": null,
+      "vocals": ["波音リリ"],
+      "work": "星丘の時計塔",
+      "category": "OP",
+      "lyricists": ["雨野しずく"],
+      "composers": ["岬ユウ"],
+      "arrangers": ["岬ユウ"],
+      "published_year": 2024,
+      "work_year": 2025,
+      "version_year": null,
+      "notes": [],
+      "basis": [
+        {"fields": ["number", "title", "vocals"], "refs": ["B"]},
+        {
+          "fields": ["work", "category", "lyricists", "composers", "arrangers", "work_year"],
+          "refs": ["C"]
+        },
+        {"fields": ["published_year"], "refs": ["D"]}
+      ],
+      "gaps": [
+        {
+          "fields": ["version", "version_year"],
+          "status": "NotApplicable",
+          "reason": "資料 B は原作 OP と同一音源と明記。独立した別版の指定はない。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "A",
+      "kind": "input",
+      "ref": "examples/README.md",
+      "locator": "資料 A　依頼メモ",
+      "finding": "作品名を「星丘の時計」と記載。"
+    },
+    {
+      "id": "B",
+      "kind": "input",
+      "ref": "examples/README.md",
+      "locator": "資料 B　販売元の商品欄",
+      "finding": "水辺レコード MZB-001、CD 1枚1曲。2025年4月6日発売。波音リリの「青い時計」は原作 OP と同一音源。"
+    },
+    {
+      "id": "C",
+      "kind": "input",
+      "ref": "examples/README.md",
+      "locator": "資料 C　制作元の作品ページ",
+      "finding": "2025年発売の「星丘の時計塔」OP。作詞は雨野しずく、作編曲は岬ユウ。"
+    },
+    {
+      "id": "D",
+      "kind": "input",
+      "ref": "examples/README.md",
+      "locator": "資料 D　公式動画概要欄",
+      "finding": "「青い時計」を使用した OP の初公開は2024年12月20日。"
+    }
+  ],
+  "review": ["資料 B の全1曲と照合。資料 A の作品名を C と D に基づき「星丘の時計塔」に修正。", "資料 D で公開年、C でゲーム発売年を再確認。未調査・矛盾なし。"],
+  "next": []
+}

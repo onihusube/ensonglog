@@ -1,0 +1,417 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ensonglog 音源調査結果 v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "album_id",
+    "issue",
+    "phase",
+    "state",
+    "album",
+    "tracks",
+    "sources",
+    "review",
+    "next"
+  ],
+  "properties": {
+    "schema_version": {"const": 1},
+    "album_id": {"type": "string", "pattern": "\\S"},
+    "issue": {"anyOf": [{"type": "integer", "minimum": 1}, {"type": "null"}]},
+    "phase": {"enum": ["Extract", "Research", "Verify"]},
+    "state": {"enum": ["Working", "NeedsReview", "Ready"]},
+    "album": {"$ref": "#/$defs/album"},
+    "tracks": {"type": "array", "items": {"$ref": "#/$defs/track"}},
+    "sources": {"type": "array", "items": {"$ref": "#/$defs/source"}},
+    "review": {"type": "array", "items": {"type": "string", "pattern": "\\S"}},
+    "next": {"type": "array", "items": {"type": "string", "pattern": "\\S"}}
+  },
+  "$defs": {
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "kind", "ref", "locator", "finding"],
+      "properties": {
+        "id": {"type": "string", "pattern": "\\S"},
+        "kind": {"enum": ["web", "issue", "image", "video", "pdf", "repo", "input", "audio"]},
+        "ref": {"type": "string", "pattern": "\\S"},
+        "locator": {"type": "string", "pattern": "\\S"},
+        "finding": {"type": "string", "pattern": "\\S"}
+      }
+    },
+    "note": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["text", "refs"],
+      "properties": {
+        "text": {"type": "string", "pattern": "\\S"},
+        "refs": {
+          "type": "array",
+          "items": {"type": "string", "pattern": "\\S"},
+          "minItems": 1,
+          "uniqueItems": true
+        }
+      }
+    },
+    "link": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["label", "url", "refs"],
+      "properties": {
+        "label": {"type": "string", "pattern": "\\S"},
+        "url": {"type": "string", "pattern": "^https?://[^\\s]+$"},
+        "refs": {
+          "type": "array",
+          "items": {"type": "string", "pattern": "\\S"},
+          "minItems": 1,
+          "uniqueItems": true
+        }
+      }
+    },
+    "date": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["event", "date"],
+      "properties": {
+        "event": {"type": "string", "pattern": "\\S"},
+        "date": {
+          "type": "string",
+          "pattern": "^[1-9][0-9]{3}(-(0[1-9]|1[0-2])(-(0[1-9]|[12][0-9]|3[01]))?)?$"
+        }
+      }
+    },
+    "counts": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["total", "by_disc"],
+      "properties": {
+        "total": {"anyOf": [{"type": "integer", "minimum": 1}, {"type": "null"}]},
+        "by_disc": {"type": "array", "items": {"type": "integer", "minimum": 1}}
+      },
+      "anyOf": [
+        {"properties": {"total": {"type": "integer", "minimum": 1}}},
+        {"properties": {"by_disc": {"minItems": 1}}}
+      ]
+    },
+    "albumBasis": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["fields", "refs"],
+      "properties": {
+        "fields": {
+          "type": "array",
+          "items": {"enum": ["title", "brand", "media", "catalog", "dates", "track_counts"]},
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "refs": {
+          "type": "array",
+          "items": {"type": "string", "pattern": "\\S"},
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "note": {"type": "string", "pattern": "\\S"}
+      }
+    },
+    "albumGap": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["fields", "status", "reason"],
+      "properties": {
+        "fields": {
+          "type": "array",
+          "items": {"enum": ["title", "brand", "media", "catalog", "dates", "track_counts"]},
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "status": {
+          "enum": ["Unsearched", "NotApplicable", "NotFound", "Conflicting", "Inaccessible"]
+        },
+        "reason": {"type": "string", "pattern": "\\S"},
+        "attempts": {
+          "type": "array",
+          "items": {"type": "string", "pattern": "\\S"},
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "refs": {
+          "type": "array",
+          "items": {"type": "string", "pattern": "\\S"},
+          "minItems": 1,
+          "uniqueItems": true
+        }
+      },
+      "allOf": [
+        {
+          "if": {"properties": {"status": {"const": "NotFound"}}},
+          "then": {"required": ["attempts"], "properties": {"attempts": {"minItems": 2}}}
+        },
+        {
+          "if": {"properties": {"status": {"const": "Conflicting"}}},
+          "then": {"required": ["refs"], "properties": {"refs": {"minItems": 2}}}
+        },
+        {
+          "if": {"properties": {"status": {"const": "Inaccessible"}}},
+          "then": {"required": ["attempts"], "properties": {"attempts": {"minItems": 1}}}
+        }
+      ]
+    },
+    "album": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "layout",
+        "links",
+        "title",
+        "brand",
+        "media",
+        "catalog",
+        "dates",
+        "track_counts",
+        "notes",
+        "basis",
+        "gaps"
+      ],
+      "properties": {
+        "layout": {"enum": ["album", "soundtrack", null]},
+        "links": {"type": "array", "items": {"$ref": "#/$defs/link"}},
+        "title": {"anyOf": [{"type": "string", "pattern": "\\S"}, {"type": "null"}]},
+        "brand": {"anyOf": [{"type": "string", "pattern": "\\S"}, {"type": "null"}]},
+        "media": {
+          "anyOf": [
+            {
+              "type": "array",
+              "items": {"type": "string", "pattern": "\\S"},
+              "minItems": 1,
+              "uniqueItems": true
+            },
+            {"type": "null"}
+          ]
+        },
+        "catalog": {
+          "anyOf": [
+            {
+              "type": "array",
+              "items": {"type": "string", "pattern": "\\S"},
+              "minItems": 1,
+              "uniqueItems": true
+            },
+            {"type": "null"}
+          ]
+        },
+        "dates": {
+          "anyOf": [
+            {"type": "array", "items": {"$ref": "#/$defs/date"}, "minItems": 1},
+            {"type": "null"}
+          ]
+        },
+        "track_counts": {"anyOf": [{"$ref": "#/$defs/counts"}, {"type": "null"}]},
+        "notes": {"type": "array", "items": {"$ref": "#/$defs/note"}},
+        "basis": {"type": "array", "items": {"$ref": "#/$defs/albumBasis"}},
+        "gaps": {"type": "array", "items": {"$ref": "#/$defs/albumGap"}}
+      }
+    },
+    "trackBasis": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["fields", "refs"],
+      "properties": {
+        "fields": {
+          "type": "array",
+          "items": {
+            "enum": ["number", "title", "version", "vocals", "work", "category", "lyricists", "composers", "arrangers", "published_year", "work_year", "version_year", "duration"]
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "refs": {
+          "type": "array",
+          "items": {"type": "string", "pattern": "\\S"},
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "note": {"type": "string", "pattern": "\\S"}
+      }
+    },
+    "trackGap": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["fields", "status", "reason"],
+      "properties": {
+        "fields": {
+          "type": "array",
+          "items": {
+            "enum": ["number", "title", "version", "vocals", "work", "category", "lyricists", "composers", "arrangers", "published_year", "work_year", "version_year", "duration"]
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "status": {
+          "enum": ["Unsearched", "NotApplicable", "NotFound", "Conflicting", "Inaccessible"]
+        },
+        "reason": {"type": "string", "pattern": "\\S"},
+        "attempts": {
+          "type": "array",
+          "items": {"type": "string", "pattern": "\\S"},
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "refs": {
+          "type": "array",
+          "items": {"type": "string", "pattern": "\\S"},
+          "minItems": 1,
+          "uniqueItems": true
+        }
+      },
+      "allOf": [
+        {
+          "if": {"properties": {"status": {"const": "NotFound"}}},
+          "then": {"required": ["attempts"], "properties": {"attempts": {"minItems": 2}}}
+        },
+        {
+          "if": {"properties": {"status": {"const": "Conflicting"}}},
+          "then": {"required": ["refs"], "properties": {"refs": {"minItems": 2}}}
+        },
+        {
+          "if": {"properties": {"status": {"const": "Inaccessible"}}},
+          "then": {"required": ["attempts"], "properties": {"attempts": {"minItems": 1}}}
+        }
+      ]
+    },
+    "track": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "disc",
+        "position",
+        "raw_title",
+        "number",
+        "title",
+        "version",
+        "vocals",
+        "work",
+        "category",
+        "lyricists",
+        "composers",
+        "arrangers",
+        "published_year",
+        "work_year",
+        "version_year",
+        "notes",
+        "basis",
+        "gaps"
+      ],
+      "properties": {
+        "disc": {"type": "integer", "minimum": 1},
+        "position": {"type": "integer", "minimum": 1},
+        "raw_title": {"anyOf": [{"type": "string", "pattern": "\\S"}, {"type": "null"}]},
+        "number": {"anyOf": [{"type": "string", "pattern": "\\S"}, {"type": "null"}]},
+        "title": {"anyOf": [{"type": "string", "pattern": "\\S"}, {"type": "null"}]},
+        "version": {"anyOf": [{"type": "string", "pattern": "\\S"}, {"type": "null"}]},
+        "vocals": {
+          "anyOf": [
+            {
+              "type": "array",
+              "items": {"type": "string", "pattern": "\\S"},
+              "minItems": 1,
+              "uniqueItems": true
+            },
+            {"type": "null"}
+          ]
+        },
+        "work": {"anyOf": [{"type": "string", "pattern": "\\S"}, {"type": "null"}]},
+        "category": {"anyOf": [{"type": "string", "pattern": "\\S"}, {"type": "null"}]},
+        "lyricists": {
+          "anyOf": [
+            {
+              "type": "array",
+              "items": {"type": "string", "pattern": "\\S"},
+              "minItems": 1,
+              "uniqueItems": true
+            },
+            {"type": "null"}
+          ]
+        },
+        "composers": {
+          "anyOf": [
+            {
+              "type": "array",
+              "items": {"type": "string", "pattern": "\\S"},
+              "minItems": 1,
+              "uniqueItems": true
+            },
+            {"type": "null"}
+          ]
+        },
+        "arrangers": {
+          "anyOf": [
+            {
+              "type": "array",
+              "items": {"type": "string", "pattern": "\\S"},
+              "minItems": 1,
+              "uniqueItems": true
+            },
+            {"type": "null"}
+          ]
+        },
+        "published_year": {
+          "anyOf": [{"type": "integer", "minimum": 1000, "maximum": 9999}, {"type": "null"}]
+        },
+        "work_year": {
+          "anyOf": [{"type": "integer", "minimum": 1000, "maximum": 9999}, {"type": "null"}]
+        },
+        "version_year": {
+          "anyOf": [{"type": "integer", "minimum": 1000, "maximum": 9999}, {"type": "null"}]
+        },
+        "duration": {
+          "anyOf": [
+            {"type": "string", "pattern": "^([0-9]+:)?[0-9]+:[0-5][0-9]$"},
+            {"type": "null"}
+          ]
+        },
+        "notes": {"type": "array", "items": {"$ref": "#/$defs/note"}},
+        "basis": {"type": "array", "items": {"$ref": "#/$defs/trackBasis"}},
+        "gaps": {"type": "array", "items": {"$ref": "#/$defs/trackGap"}}
+      }
+    }
+  },
+  "allOf": [
+    {
+      "if": {"properties": {"state": {"const": "Ready"}}},
+      "then": {
+        "properties": {
+          "phase": {"const": "Verify"},
+          "review": {"minItems": 1},
+          "sources": {"minItems": 1},
+          "next": {"maxItems": 0},
+          "album": {
+            "properties": {
+              "title": {"type": "string", "pattern": "\\S"},
+              "layout": {"type": "string"},
+              "gaps": {
+                "items": {"properties": {"status": {"enum": ["NotApplicable", "NotFound"]}}}
+              }
+            }
+          },
+          "tracks": {
+            "minItems": 1,
+            "items": {
+              "properties": {
+                "title": {"type": "string", "pattern": "\\S"},
+                "gaps": {
+                  "items": {"properties": {"status": {"enum": ["NotApplicable", "NotFound"]}}}
+                }
+              }
+            }
+          }
+        }
+      },
+      "else": {"properties": {"next": {"minItems": 1}}}
+    },
+    {
+      "if": {"properties": {"album": {"properties": {"layout": {"const": "soundtrack"}}}}},
+      "then": {"properties": {"tracks": {"items": {"required": ["duration"]}}}}
+    }
+  ]
+}
