@@ -12,6 +12,7 @@ from urllib.request import Request, build_opener
 
 from grid import unpack
 from pages import Pending, existing, propose, ready
+from pr_sources import with_sources
 from sheets import GoogleSheets, NoRedirect
 
 BOT = {"name": "github-actions[bot]",
@@ -101,7 +102,7 @@ def description(number, docs, linked):
         if diffs:
             lines.append("  - 採用年と作品年が異なる曲（採用年/作品年） " + "、".join(diffs))
     lines.extend(["", "マージ前に Issue の全商品が含まれるか、版・年・空欄・注記・一覧リンクをご確認ください。"])
-    return "\n".join(lines)
+    return with_sources("\n".join(lines), docs)
 
 
 def blob_id(content):
