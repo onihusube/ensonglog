@@ -1,4 +1,5 @@
 """No live GitHub or Google calls."""
+import html
 from pathlib import Path
 from tempfile import TemporaryDirectory
 import sys
@@ -206,6 +207,64 @@ class Flow(unittest.TestCase):
         self.assertIn("Closes #1", self.calls[3][1]["body"])
         self.assertEqual(self.execute(), 0)
         self.assertEqual(len(self.calls), 8)
+
+    def test_issue_17_same_title_cd_and_download_in_different_years(self):
+        title = "ENCORE! VOCAL COLLECTION"
+        docs = []
+        for suffix, media, date, count in [
+            ("-1", "CD", "2025-12-31", 5),
+            ("-2", "DL", "2026-07-31", 6),
+        ]:
+            doc = product(17, suffix)
+            doc["album"].update(title=title, media=[media],
+                                dates=[{"event": "発売", "date": date}],
+                                track_counts={"total": count, "by_disc": [count]})
+            doc["tracks"] = [dict(doc["tracks"][0], position=i, number=f"{i:02d}")
+                             for i in range(1, count + 1)]
+            docs.append(doc)
+
+        self.targets = [17]
+        self.tables = snapshot(*docs)
+        for year, listing in [
+            (2025, f"| 12/31 | {title} | GALEX SOFT | C107 |\n"),
+            (2026, "| 07/31 | ENCORE! VOCAL COLECTION 配信 | GALEX SOFT | 配信 |\n"),
+        ]:
+            index = self.root / f"docs/{year}/音源.md"
+            index.parent.mkdir(parents=True)
+            index.write_text(listing, encoding="utf-8")
+
+        self.assertEqual(self.execute(), 0)
+        self.assertEqual(set(self.pulls), {"automation/album-17"})
+        tree = {f["path"]: f["content"] for f in self.calls[0][1]["tree"]}
+        for year, count in [(2025, 5), (2026, 6)]:
+            body = tree.pop(f"docs/{year}/音源個別/{title}.md")
+            self.assertEqual(html.unescape(body.splitlines()[0]), f"# {title}")
+            self.assertEqual(sum(l.startswith("| ") for l in body.splitlines()), 1 + count)
+        self.assertEqual(set(tree), {"docs/2025/音源.md"})
+        self.assertIn(f"[{title}](./音源個別/ENCORE%21%20VOCAL%20COLLECTION.md)",
+                      html.unescape(tree["docs/2025/音源.md"]))
+
+    def test_same_title_and_destination_within_issue_is_still_pending(self):
+        cd, download = product(17, "-1"), product(17, "-2")
+        cd["album"]["title"] = "青い時計"
+        download["album"].update(title="青い時計", media=["DL"])
+        self.targets = [17]
+        self.tables = snapshot(cd, download)
+
+        self.assertEqual(self.execute(), 0)
+        self.assertFalse(self.calls)
+        self.log.assert_any_call("#17 保留。同名ページあり。重複を要確認")
+
+    def test_same_title_in_another_issue_is_still_pending(self):
+        first, second = product(1), product(2)
+        second["album"].update(title=first["album"]["title"],
+                               dates=[{"event": "発売", "date": "2026-04-06"}])
+        self.targets = [1, 2]
+        self.tables = snapshot(first, second)
+
+        self.assertEqual(self.execute(), 0)
+        self.assertEqual(set(self.pulls), {"automation/album-1"})
+        self.log.assert_any_call("#2 保留。同名ページあり。重複を要確認")
 
     def test_bad_row_isolated(self):
         self.tables["Tracks"][2][-1] = "bad json"

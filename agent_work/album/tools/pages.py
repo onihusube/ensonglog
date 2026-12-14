@@ -159,13 +159,18 @@ def attach(source, title, filename):
 
 def propose(root, docs, taken):
     files, names, linked = {}, set(), 0
+    issue_destinations = set()
     for doc in docs:
         title = doc["album"]["title"]
         path = page_path(doc["album"])
-        filename = path.rsplit("/", 1)[1]
+        directory, filename = path.rsplit("/", 1)
         keys = {key(title), key(filename[:-3])}
-        if (taken | names) & keys or (root / path).exists():
+        # Distinct editions in one issue may share a title across destination directories.
+        # Existing pages and proposals from other issues still reserve their names globally.
+        destinations = {(directory, name) for name in keys}
+        if taken & keys or issue_destinations & destinations or (root / path).exists():
             raise Pending("同名ページあり。重複を要確認")
+        issue_destinations.update(destinations)
         names.update(keys)
         files[path] = render(doc)
         index = path.split("/音源個別/")[0] + "/音源.md"
