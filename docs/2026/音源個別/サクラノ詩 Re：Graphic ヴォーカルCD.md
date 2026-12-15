@@ -12,10 +12,10 @@
 | 06 | Pica pica -Arrange.Ver- Short | 狩野七夏 | サクラノ詩 －櫻の森の上を舞う－ 10th Anniversary edition | ED | すかぢ | ピクセルビー | 松本文紀 |  | 2025 |
 | 07 | ZYPRESSENの花束 -Arrange.Ver- Short | Luna | サクラノ詩 －櫻の森の上を舞う－ 10th Anniversary edition | ED | すかぢ | ピクセルビー | 松本文紀 |  | 2025 |
 | 08 | 在りし日のために -Arrange.Ver- Short | Luna | サクラノ詩 －櫻の森の上を舞う－ 10th Anniversary edition | ED | すかぢ | ピクセルビー | 松本文紀 |  | 2025 |
-| 09 | 夢見る花火 Instrumental |  | サクラノ詩 －櫻の森の上を舞う－ 10th Anniversary edition | ED |  | 松本文紀 | 松本文紀 |  | 2025 |
-| 10 | Pica pica -Arrange.Ver- Instrumental |  | サクラノ詩 －櫻の森の上を舞う－ 10th Anniversary edition | ED |  | ピクセルビー | 松本文紀 |  | 2025 |
-| 11 | ZYPRESSENの花束 -Arrange.Ver- Instrumental |  | サクラノ詩 －櫻の森の上を舞う－ 10th Anniversary edition | ED |  | ピクセルビー | 松本文紀 |  | 2025 |
-| 12 | 在りし日のために -Arrange.Ver- Instrumental |  | サクラノ詩 －櫻の森の上を舞う－ 10th Anniversary edition | ED |  | ピクセルビー | 松本文紀 |  | 2025 |
+| 09 | 夢見る花火 Instrumental |  | サクラノ詩 －櫻の森の上を舞う－ 10th Anniversary edition |  |  | 松本文紀 | 松本文紀 |  | 2025 |
+| 10 | Pica pica -Arrange.Ver- Instrumental |  | サクラノ詩 －櫻の森の上を舞う－ 10th Anniversary edition |  |  | ピクセルビー | 松本文紀 |  | 2025 |
+| 11 | ZYPRESSENの花束 -Arrange.Ver- Instrumental |  | サクラノ詩 －櫻の森の上を舞う－ 10th Anniversary edition |  |  | ピクセルビー | 松本文紀 |  | 2025 |
+| 12 | 在りし日のために -Arrange.Ver- Instrumental |  | サクラノ詩 －櫻の森の上を舞う－ 10th Anniversary edition |  |  | ピクセルビー | 松本文紀 |  | 2025 |
 
 ## その他
 
