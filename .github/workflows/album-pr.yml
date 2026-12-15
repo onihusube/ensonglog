@@ -1,7 +1,7 @@
 name: Album page PRs
 on:
   schedule:
-    - cron: '17 21 * * *' # JST 06:17
+    - cron: '20 19 * * *' # JST 04:20
   workflow_dispatch:
     inputs:
       dry_run:
