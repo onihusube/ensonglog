@@ -11,7 +11,7 @@
 | 05 | 空に近い場所 | 遥 | アキゾラのメモリーズ ─特異点の奇跡─ | ED | racamyy | Keica* | Keica* |  | 2024 |
 | 06 | プリズムとレモネド | kiuy* starring 遥 | ENCORE! | OP | racamyy | 432 , 最果みのり | 432 |  | 2026 |
 | 07 | ラムネ色スケッチブック Acoustic Version | kiuy* starring 遥 | ENCORE! | 挿入歌 | Keica* | Keica* | 432 |  | 2026 |
-| 08 | ラムネ色スケッチブック | kiuy* starring 遥 | ENCORE! | 挿入歌 | Keica* | Keica* | Keica* |  | 2026 |
+| 08 | ラムネ色スケッチブック | kiuy* starring 遥 | ENCORE! | 挿入歌 | Keica* | Keica* | 432 |  | 2026 |
 | 09 | ときめきゲージは上昇中！ | kiuy* starring 遥 | ENCORE! | 挿入歌 | racamyy, Keica* | タケケ | タケケ |  | 2026 |
 | 10 | 放課後ダイアリー | kiuy* starring 遙 | ENCORE! | 挿入歌 | Keica* | 一之瀬奈都葵 | 一之瀬奈都葵 |  | 2026 |
 | 11 | 君と夏のインタールード | kiuy* starring 遙 | ENCORE! | ED | Keica* | Keica* | 432 |  | 2026 |
