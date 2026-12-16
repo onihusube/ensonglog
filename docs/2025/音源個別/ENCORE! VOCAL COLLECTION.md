@@ -1,21 +1,23 @@
-# ENCORE&#33; VOCAL COLLECTION
+# ENCORE! VOCAL COLLECTION
 
 ## 収録曲
 
 | トラック | 曲名 | ボーカル | 作品 | 種別 | 作詞 | 作曲 | 編曲 | その他 | 年 |
 |---|---|---|---|---|---|---|---|---|---|
-| 01 | プリズムとレモネド | kiuy&#42; starring 遥 | ENCORE&#33; | OP | racamyy | 432, 最果みのり | 432 |  | 2026 |
-| 02 | ラムネ色スケッチブック | kiuy&#42; starring 遥 | ENCORE&#33; | 挿入歌 | Keica&#42; | Keica&#42; | 432 |  | 2026 |
-| 03 | ときめきゲージは上昇中！ | kiuy&#42; starring 遥 | ENCORE&#33; | 挿入歌 | racamyy, Keica&#42; | タケケ | タケケ |  | 2026 |
-| 04 | 放課後ダイアリー | kiuy&#42; starring 遥 | ENCORE&#33; | 挿入歌 | Keica&#42; | 一之瀬奈都葵 | 一之瀬奈都葵 |  | 2026 |
-| 05 | 君と夏のインタールード | kiuy&#42; starring 遥 | ENCORE&#33; | ED | Keica&#42; | Keica&#42; | 432 |  | 2026 |
+| 01 | プリズムとレモネド | kiuy* starring 遥 | ENCORE! | OP | racamyy | 432, 最果みのり | 432 | Producer：racamyy, Recording Engineer：u-hi, Guitar：432 | 2026 |
+| 02 | ラムネ色スケッチブック | kiuy* starring 遥 | ENCORE! | 挿入歌 | Keica* | Keica* | 432 | Producer：racamyy, Recording Engineer：u-hi, Guitar：432 | 2026 |
+| 03 | ときめきゲージは上昇中！ | kiuy* starring 遥 | ENCORE! | 挿入歌 | racamyy, Keica* | タケケ | タケケ | Producer：racamyy, Recording Engineer：u-hi | 2026 |
+| 04 | 放課後ダイアリー | kiuy* starring 遥 | ENCORE! | 挿入歌 | Keica* | 一之瀬奈都葵 | 一之瀬奈都葵 | Producer：racamyy, Recording Engineer：u-hi | 2026 |
+| 05 | 君と夏のインタールード | kiuy* starring 遥 | ENCORE! | ED | Keica* | Keica* | 432 | Producer：racamyy, Recording Engineer：u-hi, Guitar：432 | 2026 |
+
+### 備考
+
+[配信版](../../2026/音源個別/ENCORE!%20VOCAL%20COLLECTION.md)とは収録曲が異なる。
 
 ## その他
 
-- 作品/ブランド : ENCORE&#33; / GALEX SOFT
-- [購入（BOOTH）](https://galexsoft.booth.pm/items/7732343)
+- 作品/ブランド : ENCORE! / GALEX SOFT
+- 購入先: [BOOTH](https://galexsoft.booth.pm/items/7732343)
+- 試聴: [Youtube](https://www.youtube.com/playlist?list=OLAK5uy_kVTbxKcLIE-_AULmcI6BKC2vjsdTTRZzs)
 - メディア : CD
-- C107頒布 : 2025/12/31
-- 形式はCD（CD-R）。歌詞ブックレット5P／バックインレイ付き、ジャケットは原画さびの描きおろし。
-- 12/30までの注文には体験版ver2.0ダウンロードカードが付属と案内されていた。
-- 配信版はAcoustic Verを含む全6曲で曲目が異なるため、別商品A017-2として分離した。
+- 発売日: 2025/12/31（C107）
