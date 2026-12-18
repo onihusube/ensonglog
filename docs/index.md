@@ -32,9 +32,9 @@ https://policies.google.com/technologies/partner-sites?hl=ja
 
 |ホール|配置|サークル名|商品名|その他|
 |---|---|---|---|---|
-| 東7 | A 36ab | GALEX SOFT | ENCORE! Character Song Yuki | [試聴](https://www.youtube.com/watch?v=o5wGg84ljro) [BOOTH](https://galexsoft.booth.pm/items/9380413) |
+| 東7 | A 36ab | GALEX SOFT | ENCORE! Character Song Yuki | [試聴](https://www.youtube.com/watch?v=o5wGg84ljro) [BOOTH](https://galexsoft.booth.pm/items/9380382) |
 | 東7 | A 36ab | GALEX SOFT | ENCORE! Character Song Koto | [試聴](https://www.youtube.com/watch?v=o5wGg84ljro) [BOOTH](https://galexsoft.booth.pm/items/9380433) |
-| 東7 | A 36ab | GALEX SOFT | ENCORE! Character Song Yomi | [試聴](https://www.youtube.com/watch?v=o5wGg84ljro) [BOOTH](https://galexsoft.booth.pm/items/9380382) |
+| 東7 | A 36ab | GALEX SOFT | ENCORE! Character Song Yomi | [試聴](https://www.youtube.com/watch?v=o5wGg84ljro) [BOOTH](https://galexsoft.booth.pm/items/9380413) |
 | 東7 | A 37ab | インテグラル | ネガイハテ サウンドトラック? |  |
 | 東7 | I 27b | ショコラ*プラネット | ショコラ*プラネット 1st Vocal album『Comet』 | [試聴](https://www.youtube.com/watch?v=EeuIbaZSfeo) |
 | 東7 | R 35ab | いるかのいるまち | いるかのいるまち -Isolation Dolphin Tank- サントラCD |  |
