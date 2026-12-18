@@ -1,5 +1,4 @@
 """No live GitHub or Google calls."""
-import html
 from pathlib import Path
 from tempfile import TemporaryDirectory
 import sys
@@ -71,13 +70,51 @@ class Pages(unittest.TestCase):
         body = pages.render(doc)
         self.assertNotIn("<script>", body)
         self.assertNotIn("[x]", body)
-        self.assertIn("&#124;", body)
+        self.assertIn(r"&lt;script&gt;\| \[x\](javascript:bad)\{#attr\}", body)
         self.assertNotIn("basis", body)
         self.assertNotIn(doc["review"][0], body)
         for url in ["javascript:bad", "https://user@foo/", "https://"]:
             with self.assertRaises(ValueError):
                 pages.link({"label": "x", "url": url})
         self.assertIn("%29", pages.link({"label": "x", "url": "https://example.org/a)"}))
+
+    def test_readable_page_and_index(self):
+        doc = product(1)
+        title = "ENCORE! VOCAL COLLECTION & more"
+        doc["album"].update(title=title, links=[
+            dict(label="Shop & info!", url="https://example.org/?a=1&b=2", refs=["B"])],
+            notes=[dict(text="2025 & 2026!", refs=["C"])])
+        doc["tracks"][0].update(title="Bon Voy@ge!", work="まいてつLastRun!!",
+                                vocals=["A&B", "歌手#2"])
+        body = pages.render(doc)
+        self.assertIn("# " + title + "\n", body)
+        self.assertIn("| Bon Voy@ge! | A&B, 歌手#2 | まいてつLastRun!! |", body)
+        self.assertIn("[Shop & info!](https://example.org/?a=1&b=2)", body)
+        self.assertIn("- 2025 & 2026!", body)
+        self.assertNotIn("&#", body)
+        self.assertIn(f"[{title}](./音源個別/a.md)",
+                      pages.attach(f"| 1 | {title} |  |\n", title, "a.md"))
+
+    def test_decode_before_escaping_not_after_rendering(self):
+        doc = product(1)
+        doc["album"]["title"] = "A&#38;B&#x21;"
+        doc["tracks"][0]["title"] = "&#60;script&#62;&#x7C;&#10;&#91;x&#93;(bad)&#x1F3B5;"
+        body = pages.render(doc)
+        self.assertTrue(body.startswith("# A&B!\n"))
+        self.assertIn(r"| &lt;script&gt;\| \[x\](bad)🎵 |", body)
+        self.assertNotIn("&#", body)
+        self.assertTrue(pages.page_path(doc["album"]).endswith("/A&B!.md"))
+        self.assertEqual(pages.text("&#38;#33;"), "&amp;#33;")
+        self.assertEqual(pages.text(":heart: &lt;"), "&colon;heart: &amp;lt;")
+
+    def test_old_and_new_heading_escapes(self):
+        with TemporaryDirectory() as td:
+            root = Path(td)
+            folder = root / "docs/2025/音源個別"
+            folder.mkdir(parents=True)
+            (folder / "old.md").write_text("# A&#33; B&#38;C\n", encoding="utf-8")
+            (folder / "new.md").write_text("# D\\*E &lt;F&gt;\\#\n", encoding="utf-8")
+            self.assertTrue({"a! b&c", "d*e <f>#"} <= pages.existing(root))
 
     def test_link_unique(self):
         row = "| 04/06 | 青い時計 | A |\r\n"
@@ -144,7 +181,7 @@ class Flow(unittest.TestCase):
         if path.startswith("/issues?"):
             return [{"number": n} for n in self.targets]
         if path.startswith("/issues/"):
-            return {"state": "open", "labels": [{"name": "album-pr"}]}
+            return {"state": "open", "title": "元の Issue 名", "labels": [{"name": "album-pr"}]}
         if path.startswith("/pulls?"):
             head = parse_qs(urlsplit(path).query)["head"][0].split(":")[1]
             return self.pulls.get(head, [])
@@ -204,9 +241,19 @@ class Flow(unittest.TestCase):
         self.assertEqual(sum(f["content"].count("](./") for f in tree["tree"]), 2)
         self.assertEqual(self.calls[1][1]["parents"], ["base"])
         self.assertEqual(self.calls[3][1]["base"], "master")
+        self.assertEqual(self.calls[3][1]["title"], "元の Issue 名")
+        self.assertEqual(self.calls[7][1]["title"], "青い時計 3")
         self.assertIn("Closes #1", self.calls[3][1]["body"])
         self.assertEqual(self.execute(), 0)
         self.assertEqual(len(self.calls), 8)
+
+    def test_pr_uses_plain_album_title(self):
+        doc = product(1)
+        doc["album"]["title"] = "A&#38;B * Special&#33;"
+        self.tables = snapshot(doc)
+        self.assertEqual(self.execute(), 0)
+        self.assertEqual(self.calls[3][1]["title"], "A&B * Special!")
+        self.assertIn("Closes #1", self.calls[3][1]["body"])
 
     def test_issue_17_same_title_cd_and_download_in_different_years(self):
         title = "ENCORE! VOCAL COLLECTION"
@@ -235,14 +282,15 @@ class Flow(unittest.TestCase):
 
         self.assertEqual(self.execute(), 0)
         self.assertEqual(set(self.pulls), {"automation/album-17"})
+        self.assertEqual(self.calls[3][1]["title"], title)
         tree = {f["path"]: f["content"] for f in self.calls[0][1]["tree"]}
         for year, count in [(2025, 5), (2026, 6)]:
             body = tree.pop(f"docs/{year}/音源個別/{title}.md")
-            self.assertEqual(html.unescape(body.splitlines()[0]), f"# {title}")
+            self.assertEqual(body.splitlines()[0], f"# {title}")
             self.assertEqual(sum(l.startswith("| ") for l in body.splitlines()), 1 + count)
         self.assertEqual(set(tree), {"docs/2025/音源.md"})
         self.assertIn(f"[{title}](./音源個別/ENCORE%21%20VOCAL%20COLLECTION.md)",
-                      html.unescape(tree["docs/2025/音源.md"]))
+                      tree["docs/2025/音源.md"])
 
     def test_same_title_and_destination_within_issue_is_still_pending(self):
         cd, download = product(17, "-1"), product(17, "-2")
@@ -275,10 +323,12 @@ class Flow(unittest.TestCase):
     def test_orphan_and_changed_branch(self):
         self.targets = [1]
         self.execute()
+        self.assertEqual(self.commit["commit"]["message"], "音源個別ページを追加 (#1)")
         self.pulls.clear()
         self.calls.clear()
         self.assertEqual(self.execute(), 0)
         self.assertEqual([p for p, _ in self.calls], ["/pulls"])
+        self.assertEqual(self.calls[0][1]["title"], "青い時計 1")
         self.pulls.clear()
         self.calls.clear()
         self.commit["files"][0]["sha"] = "edited"

@@ -25,6 +25,13 @@ def web(doc, sid, url):
 
 
 class Evidence(unittest.TestCase):
+    def test_pr_label_escapes_are_independent_of_page_text(self):
+        doc = example()
+        doc["sources"].append(dict(doc["sources"][0], id="S_1", kind="web",
+                                   ref="https://example.org/source"))
+        doc["album"]["basis"][0]["refs"].append("S_1")
+        self.assertIn("[S&#95;1 · example.org]", album_pr.description(6, [doc], 0))
+
     def test_only_cited_material(self):
         doc = example()
         web(doc, "A", "https://example.org/unused")

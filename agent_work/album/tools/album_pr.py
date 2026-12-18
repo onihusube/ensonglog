@@ -11,7 +11,7 @@ from urllib.parse import urlencode
 from urllib.request import Request, build_opener
 
 from grid import unpack
-from pages import Pending, existing, propose, ready
+from pages import Pending, existing, plain_text, propose, ready
 from pr_sources import with_sources
 from sheets import GoogleSheets, NoRedirect
 
@@ -110,10 +110,10 @@ def blob_id(content):
     return hashlib.sha1(f"blob {len(raw)}\0".encode() + raw).hexdigest()
 
 
-def matches(commit, files, title, base):
+def matches(commit, files, message, base):
     # A prior run might have been interrupted between creating the ref and the PR.
     items = commit["files"]
-    return (commit["commit"]["message"] == title
+    return (commit["commit"]["message"] == message
             and commit["commit"]["author"]["email"] == BOT["email"]
             and [p["sha"] for p in commit["parents"]] == [base]
             and len(items) == len(files)
@@ -121,17 +121,18 @@ def matches(commit, files, title, base):
             == {path: blob_id(content) for path, content in files.items()})
 
 
-def publish(gh, number, base, tree, branch, files, body, dry_run, label):
+def publish(gh, number, base, tree, branch, files, body, dry_run, label, *, album_title):
     head = f"automation/album-{number}"
     query = urlencode(dict(head=f"{gh.owner}:{head}", state="all", per_page=1))
     pulls = gh.api("/pulls?" + query)
     if pulls:
         return f"既存 PR #{pulls[0]['number']} を維持"
-    title = f"音源個別ページを追加 (#{number})"
+    # Keep the commit message stable for recovery of a branch without a PR.
+    message = f"音源個別ページを追加 (#{number})"
     ref = gh.api("/git/ref/heads/" + head)
     if ref:
         commit = gh.api("/commits/" + ref["object"]["sha"])
-        if not matches(commit, files, title, base):
+        if not matches(commit, files, message, base):
             raise ApiError("既存ブランチの内容または基点が異なります。手動確認が必要です")
     if dry_run:
         return "作成可能（確認のみ）"
@@ -139,11 +140,12 @@ def publish(gh, number, base, tree, branch, files, body, dry_run, label):
     if current["state"] != "open" or label.casefold() not in {
             item["name"].casefold() for item in current["labels"]}:
         raise Pending("対象から外れました")
+    title = album_title or current["title"]
     if not ref:
         items = [dict(path=path, mode="100644", type="blob", content=content)
                  for path, content in files.items()]
         new_tree = gh.api("/git/trees", {"base_tree": tree, "tree": items})
-        commit = gh.api("/git/commits", dict(message=title, tree=new_tree["sha"],
+        commit = gh.api("/git/commits", dict(message=message, tree=new_tree["sha"],
                                               parents=[base], author=BOT, committer=BOT))
         gh.api("/git/refs", {"ref": "refs/heads/" + head, "sha": commit["sha"]})
     pr = gh.api("/pulls", dict(title=title, head=head, base=branch, body=body))
@@ -168,8 +170,10 @@ def run(gh, root, base, tree, branch, label, dry_run):
         try:
             docs = ready(tables, number)
             files, names, linked = propose(root, docs, taken)
+            titles = {plain_text(doc["album"]["title"]) for doc in docs}
             result = publish(gh, number, base, tree, branch, files,
-                             description(number, docs, linked), dry_run, label)
+                             description(number, docs, linked), dry_run, label,
+                             album_title=next(iter(titles)) if len(titles) == 1 else None)
             taken.update(names)
             count = sum(len(doc["tracks"]) for doc in docs)
             report(f"#{number} {result}。{len(docs)} 商品、{count} 曲、一覧リンク候補 {linked} 件")

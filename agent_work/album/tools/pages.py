@@ -10,7 +10,8 @@ from validate import require_valid
 
 ALBUM = "トラック 曲名 ボーカル 作品 種別 作詞 作曲 編曲 その他 年".split()
 SOUNDTRACK = "トラック 曲名 ボーカル 種別 作詞 作曲 編曲 再生時間 その他".split()
-ESCAPE = {ord(c): f"&#{ord(c)};" for c in "&<>\\|*_[]{}#!" + chr(96)}
+NUMERIC_REF = re.compile(r"&#(?:[0-9]{1,7}|[xX][0-9a-fA-F]{1,6});")
+MARKDOWN_ESCAPE = str.maketrans({c: "\\" + c for c in "\\*_[]{}" + chr(96)})
 FILE_MAP = str.maketrans('/\\:*?"<>|#%', '／＼：＊？”＜＞｜＃％')
 
 
@@ -18,22 +19,31 @@ class Pending(Exception):
     """Known reason for waiting. Messages must not contain sheet values."""
 
 
+def plain_text(value):
+    # Decode only complete numeric references, once, before removing line breaks.
+    s = NUMERIC_REF.sub(lambda m: html.unescape(m[0]), str(value))
+    return re.sub(r"[\x00-\x1f\x7f]+", " ", s).strip()
+
+
 def text(value):
     if value is None:
         return ""
     if isinstance(value, list):
         return ", ".join(map(text, value))
-    s = re.sub(r"[\x00-\x1f\x7f]+", " ", str(value)).strip()
-    return re.sub(r":(?=[\w+-]+:)", "&#58;", s.translate(ESCAPE))
+    s = plain_text(value).translate(MARKDOWN_ESCAPE)
+    # Keep ordinary punctuation readable. Protect literal entities, HTML and emoji codes.
+    s = re.sub(r"&(?=#|[a-zA-Z][a-zA-Z0-9]*;)", "&amp;", s)
+    s = s.replace("<", "&lt;").replace(">", "&gt;")
+    return re.sub(r":(?=[\w+-]+:)", "&colon;", s)
 
 
-def link(item):
+def link(item, *, label_text=text):
     url = item["url"]
     parsed = urlsplit(url)
     if (parsed.scheme not in ("http", "https") or not parsed.hostname
             or parsed.username is not None or "\\" in url or re.search(r"[\x00-\x20]", url)):
         raise ValueError("invalid link")
-    return "[" + text(item["label"]) + "](" + quote(url, safe=":/?#&=%+;,~$@-") + ")"
+    return "[" + label_text(item["label"]) + "](" + quote(url, safe=":/?#&=%+;,~$@-") + ")"
 
 
 def key(s):
@@ -41,7 +51,7 @@ def key(s):
 
 
 def table_line(cells):
-    return "| " + " | ".join(map(text, cells)) + " |"
+    return "| " + " | ".join(text(v).replace("|", r"\|") for v in cells) + " |"
 
 
 def render(doc):
@@ -49,7 +59,8 @@ def render(doc):
     ost = album["layout"] == "soundtrack"
     columns = SOUNDTRACK if ost else ALBUM
     works = list(dict.fromkeys(t["work"] for t in tracks if t["work"]))
-    lines = ["# " + text(album["title"]), "", "## 収録曲", ""]
+    heading = text(album["title"]).replace("#", r"\#")
+    lines = ["# " + heading, "", "## 収録曲", ""]
     for disc, group in groupby(tracks, lambda t: t["disc"]):
         if tracks[-1]["disc"] > 1:
             lines += [f"### DISC {disc}", ""]
@@ -97,7 +108,7 @@ def page_path(album):
         raise Pending("商品日付なし。配置年を要確認")
     year = min(d["date"][:4] for d in album["dates"])
     folder = year if int(year) >= 2018 else "before"
-    name = re.sub(r"[\x00-\x1f\x7f]", " ", album["title"]).translate(FILE_MAP).strip(" .")
+    name = plain_text(album["title"]).translate(FILE_MAP).strip(" .")
     if not name or len(name.encode()) > 252 or key(name) == "index":
         raise ValueError("invalid filename")
     return f"docs/{folder}/音源個別/{name}.md"
@@ -110,6 +121,8 @@ def existing(root):
         with page.open(encoding="utf-8-sig") as stream:
             heading = next((s[2:] for s in stream if s.startswith("# ")), "")
             if heading:
+                # Recognize both old entity-encoded headings and new Markdown escapes.
+                heading = re.sub(r"\\([\\*_{}\[\]#\x60])", r"\1", heading)
                 names.add(key(html.unescape(heading)))
     return names
 
@@ -147,7 +160,7 @@ def ready(tables, number):
 
 def attach(source, title, filename):
     """Change only a single unlinked, exact title in the second column."""
-    if any(c in title for c in "|\n\r[]"):
+    if any(c in title for c in "|\n\r[]") or "|" in plain_text(title):
         return source
     pattern = re.compile(r"^(\|[^|\r\n]+\|[ \t]*)" + re.escape(title)
                          + r"(?=[ \t]*\|)", re.MULTILINE)
@@ -164,7 +177,7 @@ def propose(root, docs, taken):
         title = doc["album"]["title"]
         path = page_path(doc["album"])
         directory, filename = path.rsplit("/", 1)
-        keys = {key(title), key(filename[:-3])}
+        keys = {key(plain_text(title)), key(filename[:-3])}
         # Distinct editions in one issue may share a title across destination directories.
         # Existing pages and proposals from other issues still reserve their names globally.
         destinations = {(directory, name) for name in keys}

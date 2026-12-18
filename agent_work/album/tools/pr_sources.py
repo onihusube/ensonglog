@@ -9,6 +9,7 @@ from urllib.parse import parse_qsl, quote, urlsplit
 from pages import link
 
 ROOT = Path(__file__).resolve().parents[3]
+PR_ESCAPE = {ord(c): f"&#{ord(c)};" for c in "&<>\\|*_[]{}#!" + chr(96)}
 BODY_BUDGET = 60_000  # Leave room for edits in GitHub's PR description.
 LABELS = {
     "title": "曲名", "brand": "ブランド", "media": "媒体", "catalog": "品番",
@@ -70,6 +71,12 @@ def usages(records):
         yield f"{where}　{'、'.join(fields)}"
 
 
+def pr_label(label):
+    # Keep the original GitHub table escaping independent of MkDocs.
+    s = re.sub(r"[\x00-\x1f\x7f]+", " ", label).strip()
+    return re.sub(r":(?=[\w+-]+:)", "&#58;", s.translate(PR_ESCAPE))
+
+
 def source_rows(doc):
     sources = {s["id"]: destination(s) for s in doc["sources"]}
     uses = defaultdict(lambda: defaultdict(set))
@@ -91,7 +98,7 @@ def source_rows(doc):
     for dest, records in uses.items():
         url, name = dest
         label = " · ".join(filter(None, [", ".join(ids[dest]), name]))
-        anchor = link({"label": label, "url": url})
+        anchor = link({"label": label, "url": url}, label_text=pr_label)
         yield f"| {anchor} | {'<br>'.join(usages(records))} |"
 
 
