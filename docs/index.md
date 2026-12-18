@@ -34,6 +34,7 @@ https://policies.google.com/technologies/partner-sites?hl=ja
 |---|---|---|---|---|
 | 東7 | A 37ab | インテグラル | ネガイハテ サウンドトラック? |  |
 | 東7 | I 27b | ショコラ*プラネット | ショコラ*プラネット 1st Vocal album『Comet』 | [試聴](https://www.youtube.com/watch?v=EeuIbaZSfeo) |
+| 東7 | T 12b | ぽかぽかびより | 望却のエディシウス 主題歌CD |  |
 
 ### 3日目（12/31 木曜日）
 
