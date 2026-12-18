@@ -34,13 +34,16 @@ https://policies.google.com/technologies/partner-sites?hl=ja
 |---|---|---|---|---|
 | 東7 | A 37ab | インテグラル | ネガイハテ サウンドトラック? |  |
 | 東7 | I 27b | ショコラ*プラネット | ショコラ*プラネット 1st Vocal album『Comet』 | [試聴](https://www.youtube.com/watch?v=EeuIbaZSfeo) |
+| 東7 | R 35ab | いるかのいるまち | いるかのいるまち -Isolation Dolphin Tank- サントラCD |  |
+| 東7 | T 01ab | HoodMakers | MET@OUT サントラCD |  |
+| 東7 | T 10a | MA² | Control original soundtrack「FlorilegiuM」 | [BOOTH](https://masquaregames.booth.pm/items/9355691) |
 | 東7 | T 12b | ぽかぽかびより | 望却のエディシウス 主題歌CD |  |
 
 ### 3日目（12/31 木曜日）
 
 |ホール|配置|サークル名|商品名|その他|
 |---|---|---|---|---|
-| 西2 | い 57b | ソロオーケストラ | D.C.Ⅱ楽曲カバーCD | [BOOTH](https://kennnotori.booth.pm/items/9297948) [試聴](https://www.youtube.com/watch?v=FTPqucKYDSY) |
+| 西2 | い 47b | ソロオーケストラ | D.C.Ⅱ楽曲カバーCD | [BOOTH](https://kennnotori.booth.pm/items/9297948) [試聴](https://www.youtube.com/watch?v=FTPqucKYDSY) |
 
 ### 企業
 
