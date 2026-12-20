@@ -24,6 +24,7 @@
 - [ERCR](https://w.atwiki.jp/ercr/)
 - [MusicBrainz](https://musicbrainz.org/)
 - [VGMdb](https://vgmdb.net/)
+- [BANDiTの隠れ家](https://www.alchemics.co.jp/users/bandit/)
 
 曲名、発売日、クレジット等の事実情報は複数の情報源を照合して記載しています。各サイトの文章や画像をそのまま転載しているものではありません。情報の誤りや、権利者の方からの訂正・削除のご依頼がありましたら、GitHubのIssue等でお知らせください。
 
