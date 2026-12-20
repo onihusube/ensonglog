@@ -7,7 +7,7 @@
 | 01 | あかずとひめた | 瀧沢一留（azure studio） | クローバー図書館の住人たち II | OP | 折倉俊則 | 折倉俊則 | 折倉俊則 |  | 2015 |
 | 02 | シンソウノイズ | 霜月はるか, Ceui | シンソウノイズ ～受信探偵の事件簿～ | OP | Ayumi.(Astilbe × arendsii) | 折倉俊則 | 折倉俊則 |  | 2016 |
 | 03 | 茜色の空を | みとせのりこ | 茜色の境界線 | OP | 折倉俊則 | 折倉俊則 | 折倉俊則 |  | 2017 |
-| 04 | 紅藍 ～kure-ai～ | AiRI | Ninja Girl and the Mysterious Army of Urban Legend Monsters | OP | nissy | 折倉俊則 | 折倉俊則 | 原作主題歌のエレキギター：折倉俊則 from STRIKERS | 2019 |
+| 04 | 紅藍 ～kure-ai～ | AiRI | Ninja Girl and the Mysterious Army of Urban Legend Monsters | OP | nissy | 折倉俊則 | 折倉俊則 | E.Guitar：折倉俊則 | 2019 |
 | 05 | QUALIA：AI | 紫咲ほたる | QUALIA～約束の軌跡～ | OP | ハラユカ。 | 折倉俊則 | 折倉俊則 |  | 2020 |
 | 06 | 水彩 | riya（eufonius） | まいてつLastRun&#33;&#33; | 真闇ED | 風吹実里 | 折倉俊則 | 折倉俊則 |  | 2020 |
 | 07 | Bon Voy@ge&#33; | 新海雅代 | レヱル・ロマネスク | 主題歌 | joru from STRIKERS | 折倉俊則 | 折倉俊則 | テレビアニメ主題歌 | 2020 |
