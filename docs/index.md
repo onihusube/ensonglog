@@ -70,6 +70,7 @@ https://policies.google.com/technologies/partner-sites?hl=ja
 | 西3 | 1134 | アリスソフト | 超昂大戦　エスカレーションヒロインズ 第三部 オリジナルサウンドトラック |  |
 | 西3 | 1134 | アリスソフト | 超昂大戦　エスカレーションヒロインズ　第一部／第二部　オリジナルサウンドトラック | 再販 |
 | 西4 | 1162 | ムービック | 白昼夢の青写真『echoes of Epiphany』 | 再販 [BOOTH](https://laplacian.booth.pm/items/6803423) [🎵🔗](https://linkco.re/QGZ6HsS6) |
+| 西4 | 1233 | FAVORITE&ωstar | いろとりどりのセカイ15周年記念 オルゴール「アレセイアver」 |  |
 | 西4 | 1271 | ビジュアルアーツ | Summer Pockets Piano Arrange Album "ILLUMINA" | VA冬フェス先行 |
 | 西4 | 1271 | ビジュアルアーツ | anemoi キャラクターソング『Echo』 | VA冬フェス先行 |
 | 西4 | 1271 | ビジュアルアーツ | CLANNAD 16bit Arrangements | VA冬フェス先行 |
