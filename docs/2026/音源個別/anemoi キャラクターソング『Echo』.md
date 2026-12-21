@@ -24,9 +24,9 @@
 ## その他
 
 - 作品/ブランド : anemoi / VISUAL ARTS
+- 購入先: [VA STORE](https://va-store.jp/products/va_fes26_057)
 - 試聴: [Youtube](https://www.youtube.com/watch?v=8MCbIi8dbM8)
 - メディア : CD
-- 購入先: [VA STORE](https://va-store.jp/products/va_fes26_057)
 - 発売日: 
     - VA冬フェス : 2026/12/12
     - C109 : 2026/12/29
