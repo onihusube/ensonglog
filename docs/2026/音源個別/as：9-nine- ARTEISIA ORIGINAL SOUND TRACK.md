@@ -31,16 +31,20 @@
 | 25 | カランコエ | OFFICE DESTRUCTION GIRL | ED | OFFICE DESTRUCTION GIRL | OFFICE DESTRUCTION GIRL | OFFICE DESTRUCTION GIRL | 4:01 |  |
 | 26 | カランコエ ～inst.～ |  | ED |  | OFFICE DESTRUCTION GIRL | OFFICE DESTRUCTION GIRL | 4:01 |  |
 
+### 共通クレジット
+
+- 山口たこ（Crearts）
+- 鶴丸雄太
+- 岡村大輔
+- 蛯沢いつか
+- Music Directorはabu（Crearts）
+
 ## その他
 
 - 作品/ブランド : as:9-nine- ARTEISIA / ぱれっと with CLEARRAVE
-- [購入（BOOTH）](https://clearrave.booth.pm/items/8736689)
-- [公式作品サイト](https://9-nine-project.com/game/asnine)
+    - [公式作品サイト](https://9-nine-project.com/game/asnine)
+- 購入先: [BOOTH](https://clearrave.booth.pm/items/8736689)
 - メディア : CD
-- C108頒布 : 2026/08/15
-- BOOTH後日通販受付開始 : 2026/08/21
-- 価格5,000円。
-- 内容物はパッケージ、ディスク、歌詞カード、和泉つばす描き下ろし如月結那ミニ色紙。
-- BOOTH説明では2026年8月15〜16日のコミックマーケット108で販売した商品の後日通販（受付2026-08-21 19:00〜2026-09-07 23:59、発送は2026年10月中旬にBOOTH倉庫到着予定）。
-- オープニング・エンディングは後日サブスク配信予定と商品画像に記載。
-- 商品全体の音楽クレジットは山口たこ（Crearts）、鶴丸雄太、岡村大輔、蛯沢いつか。Music Directorはabu（Crearts）。曲ごとの内訳は未判明。
+- 発売日:
+    - C108 : 2026/08/15
+    - BOOTH後日通販受付開始 : 2026/08/21
