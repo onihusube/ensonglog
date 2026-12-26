@@ -52,11 +52,12 @@ https://policies.google.com/technologies/partner-sites?hl=ja
 | 東7 | A 36ab | GALEX SOFT | ENCORE! Character Song Yuki | [試聴](https://www.youtube.com/watch?v=o5wGg84ljro) [BOOTH](https://galexsoft.booth.pm/items/9380382) |
 | 東7 | A 36ab | GALEX SOFT | ENCORE! Character Song Koto | [試聴](https://www.youtube.com/watch?v=o5wGg84ljro) [BOOTH](https://galexsoft.booth.pm/items/9380433) |
 | 東7 | A 36ab | GALEX SOFT | ENCORE! Character Song Yomi | [試聴](https://www.youtube.com/watch?v=o5wGg84ljro) [BOOTH](https://galexsoft.booth.pm/items/9380413) |
-| 東7 | A 37ab | インテグラル | ネガイハテ サウンドトラック? |  |
+| 東7 | A 37ab | インテグラル | ネガイヘテ オリジナルサウンドトラック | セット＆単体で頒布予定 |
 | 東7 | I 27b | ショコラ*プラネット | ショコラ*プラネット 1st Vocal album『Comet』 | [試聴](https://www.youtube.com/watch?v=EeuIbaZSfeo) |
 | 東7 | R 35ab | いるかのいるまち | いるかのいるまち -Isolation Dolphin Tank- サントラCD |  |
-| 東7 | T 01ab | HoodMakers | MET@OUT サントラCD |  |
+| 東7 | T 01ab | HoodMakers | MET@OUT Original Soundtrack |  |
 | 東7 | T 10a | MA² | Control original soundtrack「FlorilegiuM」 | [BOOTH](https://masquaregames.booth.pm/items/9355691) |
+| 東7 | T 12a | 七夕プラネット | スノ＊メモ -Snowmelt Memory- サウンドトラック | 単品/豪華版特典 [BOOTH](https://tanabataplanet.booth.pm/items/9512808) |
 | 東7 | T 12b | ぽかぽかびより | 望却のエディシウス 主題歌CD |  |
 
 ### 3日目（12/31 木曜日）
@@ -72,7 +73,7 @@ https://policies.google.com/technologies/partner-sites?hl=ja
 | 西3 | 1123 | ケロQ&枕 | 素晴らしき日々 新装版 ヴォーカルCD |  |
 | 西3 | 1123 | ケロQ&枕 | 素晴らしき日々 新装版 サウンドトラックCD |  |
 | 西3 | 1123 | ケロQ&枕 | 素晴らしき日々 夜の向日葵オルゴール |  |
-| 西3 | 1134 | アリスソフト | 超昂大戦　エスカレーションヒロインズ 第三部 オリジナルサウンドトラック |  |
+| 西3 | 1134 | アリスソフト | 超昂大戦　エスカレーションヒロインズ 第三部 オリジナルサウンドトラック | [試聴](https://www.youtube.com/watch?v=h8ruttW86cw) [🎵🔗](https://linkco.re/4Eu0eXrB) |
 | 西3 | 1134 | アリスソフト | 超昂大戦　エスカレーションヒロインズ　第一部／第二部　オリジナルサウンドトラック | 再販 |
 | 西4 | 1162 | ムービック | 白昼夢の青写真『echoes of Epiphany』 | 再販 [BOOTH](https://laplacian.booth.pm/items/6803423) [🎵🔗](https://linkco.re/QGZ6HsS6) |
 | 西4 | 1233 | FAVORITE&ωstar | いろとりどりのセカイ15周年記念 オルゴール「アレセイアver」 |  |
