@@ -70,7 +70,7 @@ https://policies.google.com/technologies/partner-sites?hl=ja
 | 東7 | T 01ab | HoodMakers | HoodMaker 劇中歌・劇中BGM OST | 既刊 |
 | 東7 | T 02ab | Cynical Honey | 終わりの鐘が鳴る前に ボーカルアルバム「季憶」 | 既刊 |
 | 東7 | T 10a | MA² | Control original soundtrack「FlorilegiuM」 | [BOOTH](https://masquaregames.booth.pm/items/9355691) |
-| 東7 | T 12a | 七夕プラネット | スノ＊メモ -Snowmelt Memory- サウンドトラック | 単品/豪華版特典 [BOOTH](https://tanabataplanet.booth.pm/items/9512808) |
+| 東7 | T 12a | 七夕プラネット | スノ＊メモ -Snowmelt Memory- サウンドトラック | 単品/豪華版特典 [BOOTH](https://tanabataplanet.booth.pm/items/9512808) [BOOTH（単品）](https://tanabataplanet.booth.pm/items/9547255) |
 | 東7 | T 12b | ぽかぽかびより | 望却のエディシウス 主題歌CD |  |
 | 東7 | T 15a | 深海の北極星 | リコレクトエデン サウンドトラックデータ | ディスク同梱 |
 | 南1 | T 15b | Null:SheeP | キミと出会うも多生の縁 サントラ付き初回限定版 | 再販（C106）[BOOTH](https://nullsheep.booth.pm/items/7328936) |
