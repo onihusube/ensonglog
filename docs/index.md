@@ -58,7 +58,7 @@ https://policies.google.com/technologies/partner-sites?hl=ja
 | 東7 | R 37ab | ななにのん | うわのそらぼ abstract | 犯人はメイド 主題歌収録 |
 | 東7 | R 39a | 蛆蟲 | 東京都繰子の事件簿～FileXX：総劇判集～（サウンドトラック） | 既刊 |
 | 東7 | S 01ab | MUGnet | 梵天世界の壊し方 Original Soundtrack | C107先行 [BOOTH](https://mugnet.booth.pm/items/7823321) |
-| 東7 | S 03a | Astro Shaft | "SPHENE" 星天へ発つ日 OST | C108先行 [試聴](https://www.youtube.com/watch?v=KYJcFdwTIC0) |
+| 東7 | S 03a | Astro Shaft | "SPHENE" 星天へ発つ日 OST | [試聴](https://www.youtube.com/watch?v=KYJcFdwTIC0) |
 | 東7 | S 05a | にゃんさんねこ | 天津乙女のモクシャマルガ ReMastered ver.2.0 Remasterパック特典CD | ED「スタードラスト」収録 |
 | 東7 | S 08b | 幻踏廻廊 | nostartifica サウンドトラック | ゲームディスクに楽曲データ付属 |
 | 東7 | S 08b | 幻踏廻廊 | 旧作 サウンドトラック | 既刊、ゲームディスクに楽曲データ付属 |
