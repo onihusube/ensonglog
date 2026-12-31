@@ -33,6 +33,10 @@ nav:
       - 2018年音源リスト : 2018/音源.md
       - 2017年以前 : before/音源.md
 
+    - 📂 その他:
+      - ソーシャルゲーム派生曲 : others/ソーシャルゲーム派生曲.md
+      - 音声作品の曲 : others/音声作品の曲.md
+
 theme:
   name: 'material'
   language: ja
