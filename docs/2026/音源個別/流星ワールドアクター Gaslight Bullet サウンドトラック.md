@@ -23,7 +23,7 @@
 | 17 | 撃ち砕いた夜空の果て |  | BGM |  |  |  | 1:39 |  |
 | 18 | Gaslight Bullet | 紫咲ほたる | ED | 山口たこ（Crearts） | 山口たこ（Crearts） | 山口たこ（Crearts） | 5:13 |  |
 | 19 | Gaslight Bullet Inst Ver. |  |  |  | 山口たこ（Crearts） | 山口たこ（Crearts） | 5:13 |  |
-| 20 | Unbreakable World Actor | Daisy×Daisy | グランドED | 山口たこ（Crearts） |  | 山口たこ（Crearts） | 4:11 |  |
+| 20 | Unbreakable World Actor | Daisy×Daisy | グランドED | 山口たこ（Crearts） | 山口たこ（Crearts） | 山口たこ（Crearts） | 4:11 |  |
 | 21 | Unbreakable World Actor Inst Ver. |  |  |  |  | 山口たこ（Crearts） | 4:08 |  |
 
 ### 共通クレジット
