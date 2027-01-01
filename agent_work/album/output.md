@@ -13,7 +13,7 @@
 | `tracks` | ディスク、掲載順に並べたトラックの配列 |
 | `sources` | この商品内で参照する資料の一覧。同じ URL でも確認箇所が違えば別 ID にできる |
 | `review` | 再確認した範囲、修正点、検証結果、任意のリンク候補を短く記録する文字列の配列 |
-| `next` | 再開する対象、必要な操作・検索先の配列。完了時は空配列 |
+| `next` | 再開先を記した文字列の配列。共有シートで作業するときは先頭要素に [担当記録](selection.md) を1文字列で入れる。完了時（`Ready`）は担当記録も含めて空配列 `[]` にする |
 
 `album` の調査項目は `title`、`brand`、`media`、`catalog`、`dates`、`track_counts` である。`layout` は表示形式として `album` または `soundtrack` を選び、判定前は null とする。`track_counts` は公称曲数を示し、`total` に総数、`by_disc` に DISC 1 から順に各盤の曲数を入れる。総数だけ判明していれば `by_disc` を空配列とし、内訳だけ判明していれば `total` を null とする。公称数自体がなければ `track_counts` は null とする。
 
