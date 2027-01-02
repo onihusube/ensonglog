@@ -15,11 +15,9 @@
 
 ## その他
 
-- ブランド : solfa
-- [購入（BOOTH）](https://madaranosora.booth.pm/items/9482970)
+- アーティスト : solfa feat.夢乃ゆきlfa
+- 購入先: [BOOTH](https://madaranosora.booth.pm/items/9482970)
 - メディア : CD
-- 品番 : MSRC-168
-- 電気外祭り2026 WINTER頒布 : 2026/12/28
-- BOOTH通販発送開始予定 : 2026/12/30
-- 価格はBOOTH通販3,000円（VGMdbは3,300円と記載）。JAN 4571312471582。ジャケットイラストはきみしま青。
-- Issue・既存音源リストの表記は「ワークスアルバム」、BOOTH商品名は「ワークスベスト」。商品名はBOOTHを採用。
+- 発売日:
+    - 電気外祭り2026 WINTER : 2026/12/28
+    - BOOTH通販発送開始予定 : 2026/12/30
