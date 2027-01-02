@@ -15,7 +15,7 @@
 
 ## その他
 
-- アーティスト : solfa feat.夢乃ゆきlfa
+- アーティスト : solfa feat.夢乃ゆき
 - 購入先: [BOOTH](https://madaranosora.booth.pm/items/9482970)
 - メディア : CD
 - 発売日:
