@@ -14,8 +14,12 @@
 | 08 | 僕たちの明日へ | miru | シークレットゲーム -KILLER QUEEN- PORTABLE | ED | yozakura | なるちょ | なるちょ |  | 2010 |
 | 09 | Sign | miru | うたてめぐり | ED | yozakura | なるちょ |  |  | 2010 |
 
-## その他
+### 共通クレジット
 
+- マスタリング：高梨佳汰
+- 制作総指揮：合同会社リミットレス
+
+## その他
 
 - アーティスト : miru
     - [ワークスベストアルバム特設ページ](https://muse.ai/s/besutoarubamuguang-gao-lp-xlxk6xp9xbxvwxjwxr/Ev1k6qbPfC5YRKwiw6jJImzFFIjwMMRPFC9M1SVxT70)
